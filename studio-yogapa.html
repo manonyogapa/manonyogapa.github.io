@@ -1176,6 +1176,18 @@
     .pre-row { display: grid; gap: 22px; }
     @media (min-width: 640px) { .pre-row { grid-template-columns: 1fr 1fr; } }
     @media (max-width: 600px) { .pre-form { padding: 26px 20px; } }
+    .choix { display: grid; gap: 18px; margin: 40px auto 0; max-width: 820px; text-align: left; }
+    @media (min-width: 700px) { .choix { grid-template-columns: 1fr 1fr; } }
+    .choix-card { display: flex; flex-direction: column; gap: 8px; padding: 26px 26px 24px; border-radius: 18px; text-decoration: none; transition: transform .25s ease, box-shadow .25s ease; }
+    .choix-card:hover { transform: translateY(-3px); box-shadow: 0 14px 34px rgba(27, 34, 51, .14); }
+    .choix-visio { background: #1E2B45; color: #fff; }
+    .choix-salle { background: #fff; color: #2B1F2A; border: 1.5px solid rgba(122,62,101,.35); border-top: 6px solid #7A3E65; }
+    .choix-tag { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; opacity: .8; }
+    .choix-salle .choix-tag, .choix-salle .choix-titre, .choix-salle .choix-lien { color: #7A3E65; }
+    .choix-titre { font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 500; line-height: 1.1; }
+    .choix-txt { font-size: 15px; line-height: 1.55; opacity: .9; }
+    .choix-prix { font-size: 15px; font-weight: 600; margin-top: 4px; }
+    .choix-lien { font-size: 14px; font-weight: 600; margin-top: 6px; }
     .salle-section { padding: 100px 24px; background: var(--warm-white); border-top: 1px solid rgba(30, 43, 69, .1); }
     .salle-inner { max-width: 900px; margin: 0 auto; }
     .salle-card { background: #fff; border-radius: var(--radius); border: 1px solid rgba(122,62,101,.18); border-left: 8px solid #7A3E65; padding: 40px; }
@@ -1214,14 +1226,28 @@
       <p class="studio-tagline">Studio d'activité physique adaptée &amp; yoga adapté</p>
       <p class="hero-desc">Des cours collectifs doux et adaptés à chacun : en visio, où que vous soyez, et en salle à
         Carcassonne.</p>
-      <div class="launch-badge only-pre">✨ Ouverture le lundi 7 décembre · 1er cours offert aux pré-inscrits</div>
-      <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-top: 40px;">
-        <a href="#preinscription" class="btn-primary only-pre" style="font-size:16px; padding:18px 36px;">Je me pré-inscris ↓</a>
-        <a href="#planning" class="btn-primary only-open" style="font-size:16px; padding:18px 36px;">Découvrir le planning ↓</a>
-        <a href="#carcassonne" class="btn-secondary" style="font-size:16px; padding:18px 36px;">Cours à Carcassonne ↓</a>
-        <a href="index.html" class="btn-secondary" style="font-size:16px; padding:18px 36px;">Visiter mon site
-          internet</a>
+      <div class="launch-badge only-pre">✨ Cours en visio : ouverture le lundi 7 décembre · 1er cours offert aux pré-inscrits</div>
+      <div class="choix">
+        <a class="choix-card choix-visio" href="#tarifs">
+          <span class="choix-tag">En visio · partout en France</span>
+          <span class="choix-titre">Les cours en visio</span>
+          <span class="choix-txt">Yoga doux, APA ouvert à tous, cours senior, abdos / dos. Depuis chez vous, en petit groupe.</span>
+          <span class="choix-prix">13 € la séance · 30 € par mois</span>
+          <span class="choix-lien">Découvrir →</span>
+        </a>
+        <a class="choix-card choix-salle" href="#carcassonne">
+          <span class="choix-tag">En salle · Carcassonne</span>
+          <span class="choix-titre">Les cours à Carcassonne</span>
+          <span class="choix-txt">Santé de la femme, au Hangar Blanc, le mardi soir. En petit groupe de 10 personnes maximum.</span>
+          <span class="choix-prix">15 € la séance · 110 € le trimestre</span>
+          <span class="choix-lien">Découvrir →</span>
+        </a>
       </div>
+      <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 28px;">
+        <a href="#preinscription" class="btn-primary only-pre" style="font-size:15px; padding:16px 30px;">Je me pré-inscris aux cours en visio ↓</a>
+        <a href="#planning" class="btn-primary only-open" style="font-size:15px; padding:16px 30px;">Voir le planning ↓</a>
+      </div>
+      <p style="margin-top: 22px;"><a href="index.html" style="color: var(--text-mid); font-size: 15px;">Visiter mon site internet →</a></p>
     </div>
   </header>
 
@@ -1296,8 +1322,9 @@
     style="padding: 100px 24px; background: var(--warm-white); border-top: 1px solid rgba(30, 43, 69, .1);">
     <div class="tarifs-inner" style="max-width: 1100px; margin: 0 auto;">
       <div style="text-align:center; margin-bottom: 60px;">
-        <p class="section-label">Investir en soi</p>
-        <h2 class="section-title">Tarifs & <em>Formules</em></h2>
+        <p class="section-label">Studio en ligne · en visio</p>
+        <h2 class="section-title">Les cours <em>en visio</em></h2>
+        <p style="color: var(--text-mid); font-size: 17px; margin-top: -24px;">Yoga doux, APA ouvert à tous, cours senior et abdos / dos, en direct depuis chez vous.</p>
       </div>
       <div class="tarifs-grid"
         style="display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px;">
@@ -1370,62 +1397,12 @@
     </div>
   </section>
 
-  <!-- TEMOIGNAGES -->
-  <section class="testi-section" style="padding: 100px 24px; background: var(--cream);">
-    <div class="testi-inner" style="max-width: 900px; margin: 0 auto;">
-      <div style="text-align:center; margin-bottom: 50px;">
-        <p class="section-label">Vos retours</p>
-        <h2 class="section-title">Partagez votre <em>expérience</em></h2>
-      </div>
-
-      <div
-        style="text-align:center; margin-bottom: 40px; ">
-        <p style="font-size: 18px; color: var(--text-mid); line-height: 1.6;">Vos retours sont précieux ! Laissez un
-          petit mot sur votre pratique d'Activité Physique Adaptée ou de Yoga Adapté ensemble.</p>
-      </div>
-
-      <div
-        style="background: white; padding: 40px; border-radius: var(--radius); border: 1px solid rgba(30, 43, 69, .1); box-shadow: 0 10px 40px rgba(27, 34, 51, .05);">
-        <form id="avis-form" action="https://formspree.io/f/xrealwrg" method="POST"
-          style="display: flex; flex-direction: column; gap: 24px;">
-
-          <div>
-            <label
-              style="display: block; font-size: 15px; font-weight: 500; color: var(--text-dark); margin-bottom: 10px;">Votre
-              Prénom</label>
-            <input type="text" name="Prenom" required
-              style="width: 100%; padding: 16px; font-family: 'Montserrat', sans-serif; font-size: 16px; border: 1px solid rgba(30, 43, 69, .25); border-radius: 12px; background: #fafbfc; outline: none; transition: border-color 0.2s;"
-              onfocus="this.style.borderColor='var(--sage)'" onblur="this.style.borderColor='rgba(30, 43, 69, .25)'">
-          </div>
-
-          <div>
-            <label
-              style="display: block; font-size: 15px; font-weight: 500; color: var(--text-dark); margin-bottom: 10px;">Votre
-              Avis</label>
-            <textarea name="Avis" rows="5" required
-              style="width: 100%; padding: 16px; font-family: 'Montserrat', sans-serif; font-size: 16px; border: 1px solid rgba(30, 43, 69, .25); border-radius: 12px; background: #fafbfc; outline: none; resize: vertical; transition: border-color 0.2s;"
-              onfocus="this.style.borderColor='var(--sage)'" onblur="this.style.borderColor='rgba(30, 43, 69, .25)'"
-              placeholder="Racontez comment se passent vos séances..."></textarea>
-          </div>
-
-          <button type="submit" class="btn-primary"
-            style="border: none; cursor: pointer; font-size: 18px; padding: 20px; width: 100%; margin-top: 8px;">Envoyer
-            mon témoignage</button>
-          <input type="hidden" name="_subject" value="Nouvel avis depuis le studio en ligne">
-          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute; left:-5000px;">
-          <p id="avis-status" role="status" aria-live="polite" style="margin:0; text-align:center; font-weight:500;"></p>
-        </form>
-      </div>
-
-    </div>
-  </section>
-
   <!-- COMMENT CA MARCHE -->
   <section class="how-section"
     style="padding: 100px 24px; background: var(--warm-white); border-top: 1px solid rgba(30, 43, 69, .1); border-bottom: 1px solid rgba(30, 43, 69, .1);">
     <div style="max-width: 1100px; margin: 0 auto;">
       <div style="text-align:center; margin-bottom: 60px;">
-        <p class="section-label">Le studio en ligne</p>
+        <p class="section-label">Les cours en visio</p>
         <h2 class="section-title">Comment ça <em>marche ?</em></h2>
       </div>
       <div
@@ -1473,26 +1450,6 @@
     </div>
   </section>
 
-  <!-- CALENDRIER -->
-  <section class="cal-section" id="planning">
-    <div class="cal-header">
-      <div class="cal-title-block">
-        <p class="section-label">Planning</p>
-        <h2>Les cours <em>de la semaine</em></h2>
-      </div>
-      <div class="week-nav">
-        <button class="nav-btn" onclick="changeWeek(-1)">‹</button>
-        <span class="week-label" id="week-label"></span>
-        <button class="nav-btn" onclick="changeWeek(1)">›</button>
-        <button class="today-btn" onclick="goToday()">Aujourd'hui</button>
-      </div>
-    </div>
-    <p class="pause-note">🎄 Pause des fêtes du 21 décembre au 3 janvier inclus · reprise le lundi 4 janvier</p>
-    <div class="cal-wrapper">
-      <div class="cal-grid" id="cal-grid"></div>
-    </div>
-  </section>
-
   <!-- COURS À CARCASSONNE (en salle) -->
   <section class="salle-section" id="carcassonne">
     <div class="salle-inner">
@@ -1521,6 +1478,26 @@
         <p class="salle-note">Le paiement de ce cours se fait sur place, pas en ligne : les liens de paiement du studio en
           visio ne concernent que les cours en visio.</p>
       </article>
+    </div>
+  </section>
+
+  <!-- CALENDRIER -->
+  <section class="cal-section" id="planning">
+    <div class="cal-header">
+      <div class="cal-title-block">
+        <p class="section-label">Planning</p>
+        <h2>Les cours <em>de la semaine</em></h2>
+      </div>
+      <div class="week-nav">
+        <button class="nav-btn" onclick="changeWeek(-1)">‹</button>
+        <span class="week-label" id="week-label"></span>
+        <button class="nav-btn" onclick="changeWeek(1)">›</button>
+        <button class="today-btn" onclick="goToday()">Aujourd'hui</button>
+      </div>
+    </div>
+    <p class="pause-note">🎄 Pause des fêtes du 21 décembre au 3 janvier inclus · reprise le lundi 4 janvier</p>
+    <div class="cal-wrapper">
+      <div class="cal-grid" id="cal-grid"></div>
     </div>
   </section>
 
@@ -1577,6 +1554,56 @@
         <button type="submit" class="btn-primary" style="border: none; cursor: pointer; font-size: 17px; padding: 18px; width: 100%;">Je me pré-inscris</button>
         <p id="pre-status" role="status" aria-live="polite" style="margin:0; text-align:center; font-weight:500;"></p>
       </form>
+    </div>
+  </section>
+
+  <!-- TEMOIGNAGES -->
+  <section class="testi-section" style="padding: 100px 24px; background: var(--cream);">
+    <div class="testi-inner" style="max-width: 900px; margin: 0 auto;">
+      <div style="text-align:center; margin-bottom: 50px;">
+        <p class="section-label">Vos retours</p>
+        <h2 class="section-title">Partagez votre <em>expérience</em></h2>
+      </div>
+
+      <div
+        style="text-align:center; margin-bottom: 40px; ">
+        <p style="font-size: 18px; color: var(--text-mid); line-height: 1.6;">Vos retours sont précieux ! Laissez un
+          petit mot sur votre pratique d'Activité Physique Adaptée ou de Yoga Adapté ensemble.</p>
+      </div>
+
+      <div
+        style="background: white; padding: 40px; border-radius: var(--radius); border: 1px solid rgba(30, 43, 69, .1); box-shadow: 0 10px 40px rgba(27, 34, 51, .05);">
+        <form id="avis-form" action="https://formspree.io/f/xrealwrg" method="POST"
+          style="display: flex; flex-direction: column; gap: 24px;">
+
+          <div>
+            <label
+              style="display: block; font-size: 15px; font-weight: 500; color: var(--text-dark); margin-bottom: 10px;">Votre
+              Prénom</label>
+            <input type="text" name="Prenom" required
+              style="width: 100%; padding: 16px; font-family: 'Montserrat', sans-serif; font-size: 16px; border: 1px solid rgba(30, 43, 69, .25); border-radius: 12px; background: #fafbfc; outline: none; transition: border-color 0.2s;"
+              onfocus="this.style.borderColor='var(--sage)'" onblur="this.style.borderColor='rgba(30, 43, 69, .25)'">
+          </div>
+
+          <div>
+            <label
+              style="display: block; font-size: 15px; font-weight: 500; color: var(--text-dark); margin-bottom: 10px;">Votre
+              Avis</label>
+            <textarea name="Avis" rows="5" required
+              style="width: 100%; padding: 16px; font-family: 'Montserrat', sans-serif; font-size: 16px; border: 1px solid rgba(30, 43, 69, .25); border-radius: 12px; background: #fafbfc; outline: none; resize: vertical; transition: border-color 0.2s;"
+              onfocus="this.style.borderColor='var(--sage)'" onblur="this.style.borderColor='rgba(30, 43, 69, .25)'"
+              placeholder="Racontez comment se passent vos séances..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary"
+            style="border: none; cursor: pointer; font-size: 18px; padding: 20px; width: 100%; margin-top: 8px;">Envoyer
+            mon témoignage</button>
+          <input type="hidden" name="_subject" value="Nouvel avis depuis le studio en ligne">
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute; left:-5000px;">
+          <p id="avis-status" role="status" aria-live="polite" style="margin:0; text-align:center; font-weight:500;"></p>
+        </form>
+      </div>
+
     </div>
   </section>
 
