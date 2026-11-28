@@ -9,23 +9,23 @@
   <link rel="icon" type="image/png" href="logo-studio.png">
   <title>Studio YOGAPA — par Manon</title>
   <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@400;500;600&display=swap"
     rel="stylesheet">
   <style>
     :root {
-      --sage: #7a9e7e;
-      --sage-light: #b5ceb8;
-      --sage-pale: #e8f0e9;
-      --sage-deep: #4a6e4f;
-      --sand: #e8ddd0;
-      --sand-deep: #c9b9a7;
-      --clay: #c4845a;
-      --cream: #faf7f2;
-      --warm-white: #f5f0ea;
-      --text-dark: #2a2520;
-      --text-mid: #6b5e52;
-      --text-light: #9e9188;
-      --radius: 20px;
+      --sage: #4A5D7E;
+      --sage-light: #C9D1DE;
+      --sage-pale: #EEF1F6;
+      --sage-deep: #1E2B45;
+      --sand: #E3E7EE;
+      --sand-deep: #C9D1DE;
+      --clay: #B5652F;
+      --cream: #FFFFFF;
+      --warm-white: #F4F6F9;
+      --text-dark: #1B2233;
+      --text-mid: #4A5468;
+      --text-light: #7C8698;
+      --radius: 18px;
     }
 
     * {
@@ -35,7 +35,7 @@
     }
 
     body {
-      font-family: 'DM Sans', sans-serif;
+      font-family: 'Montserrat', sans-serif;
       background: var(--cream);
       color: var(--text-dark);
       overflow-x: hidden;
@@ -60,9 +60,9 @@
       position: absolute;
       inset: 0;
       background:
-        radial-gradient(ellipse 80% 60% at 20% 80%, rgba(181, 206, 184, .35) 0%, transparent 60%),
+        radial-gradient(ellipse 80% 60% at 20% 80%, rgba(201, 209, 222, .35) 0%, transparent 60%),
         radial-gradient(ellipse 60% 50% at 80% 20%, rgba(196, 132, 90, .12) 0%, transparent 55%),
-        radial-gradient(ellipse 90% 70% at 50% 50%, rgba(232, 221, 208, .4) 0%, transparent 70%);
+        radial-gradient(ellipse 90% 70% at 50% 50%, rgba(227, 231, 238, .5) 0%, transparent 70%);
       z-index: 0;
     }
 
@@ -119,7 +119,7 @@
 
     .deco-ring {
       position: absolute;
-      border: 1px solid rgba(122, 158, 126, .15);
+      border: 1px solid rgba(30, 43, 69, .15);
       border-radius: 50%;
       z-index: 0;
     }
@@ -152,8 +152,8 @@
       letter-spacing: .2em;
       text-transform: uppercase;
       color: var(--sage-deep);
-      background: rgba(122, 158, 126, .12);
-      border: 1px solid rgba(122, 158, 126, .25);
+      background: rgba(30, 43, 69, .12);
+      border: 1px solid rgba(30, 43, 69, .25);
       padding: 8px 20px;
       border-radius: 100px;
       margin-bottom: 28px;
@@ -276,7 +276,7 @@
       width: 36px;
       height: 36px;
       border-radius: 50%;
-      border: 1px solid rgba(122, 158, 126, .25);
+      border: 1px solid rgba(30, 43, 69, .25);
       background: var(--warm-white);
       color: var(--sage-deep);
       font-size: 15px;
@@ -296,10 +296,10 @@
     .today-btn {
       padding: 8px 16px;
       border-radius: 100px;
-      border: 1px solid rgba(122, 158, 126, .25);
+      border: 1px solid rgba(30, 43, 69, .25);
       background: var(--warm-white);
       color: var(--sage-deep);
-      font-family: 'DM Sans', sans-serif;
+      font-family: 'Montserrat', sans-serif;
       font-size: 11px;
       font-weight: 500;
       letter-spacing: .08em;
@@ -324,25 +324,25 @@
       display: grid;
       grid-template-columns: 64px repeat(7, 1fr);
       min-width: 700px;
-      border: 2px solid rgba(122, 158, 126, .6);
+      border: 2px solid rgba(30, 43, 69, .6);
       border-radius: 16px;
       overflow: hidden;
       background: #fff;
-      box-shadow: 0 4px 30px rgba(42, 37, 32, .1);
+      box-shadow: 0 4px 30px rgba(27, 34, 51, .1);
     }
 
     /* En-têtes */
     .cal-corner {
-      background: #fafaf8;
-      border-bottom: 3px solid rgba(122, 158, 126, .6);
+      background: #fafbfc;
+      border-bottom: 3px solid rgba(30, 43, 69, .6);
     }
 
     .day-header {
       padding: 16px 6px 14px;
       text-align: center;
-      border-bottom: 3px solid rgba(122, 158, 126, .6);
-      border-left: 2px solid rgba(122, 158, 126, .4);
-      background: #fafaf8;
+      border-bottom: 3px solid rgba(30, 43, 69, .6);
+      border-left: 2px solid rgba(30, 43, 69, .4);
+      background: #fafbfc;
     }
 
     .day-name {
@@ -384,8 +384,8 @@
       font-size: 14px;
       font-weight: 500;
       color: var(--text-dark);
-      border-bottom: 1px solid rgba(122, 158, 126, .4);
-      background: #fafaf8;
+      border-bottom: 1px solid rgba(30, 43, 69, .4);
+      background: #fafbfc;
       letter-spacing: .02em;
     }
 
@@ -395,18 +395,18 @@
 
     /* Colonnes jours */
     .day-col {
-      border-left: 2px solid rgba(122, 158, 126, .4);
+      border-left: 2px solid rgba(30, 43, 69, .4);
       position: relative;
       background: #fff;
     }
 
     .day-cell {
       height: 60px;
-      border-bottom: 1px solid rgba(122, 158, 126, .4);
+      border-bottom: 1px solid rgba(30, 43, 69, .4);
     }
 
     .day-cell.half {
-      border-bottom: 1px dashed rgba(122, 158, 126, .2);
+      border-bottom: 1px dashed rgba(30, 43, 69, .2);
     }
 
     .day-cell:last-child {
@@ -429,8 +429,8 @@
     }
 
     .cours-block.abdos {
-      background: rgba(122, 158, 126, .1);
-      border: 1px solid rgba(122, 158, 126, .22);
+      background: rgba(30, 43, 69, .1);
+      border: 1px solid rgba(30, 43, 69, .22);
       border-left-color: var(--sage-deep) !important;
     }
 
@@ -452,14 +452,14 @@
     }
 
     .cours-block.yoga {
-      background: rgba(143, 120, 170, .1);
-      border: 1px solid rgba(143, 120, 170, .25);
-      border-left-color: #7D6699 !important;
+      background: rgba(46, 111, 142, .1);
+      border: 1px solid rgba(46, 111, 142, .25);
+      border-left-color: #2E6F8E !important;
     }
 
     .cours-block.yoga .cours-block-name,
     .cours-block.yoga .cours-block-places {
-      color: #654F80;
+      color: #245A74;
     }
 
     .cours-block.femme {
@@ -473,9 +473,11 @@
       color: #7A3E65;
     }
 
+    .cours-block.bientot { opacity: .6; border-style: dashed !important; border-left-style: solid !important; }
+
     .cours-block:hover {
       transform: translateY(-1px) scale(1.01);
-      box-shadow: 0 6px 20px rgba(42, 37, 32, .1);
+      box-shadow: 0 6px 20px rgba(27, 34, 51, .1);
       z-index: 3;
     }
 
@@ -531,7 +533,7 @@
     /* BIENTÔT */
     .soon-section {
       background: var(--warm-white);
-      border-top: 1px solid rgba(122, 158, 126, .1);
+      border-top: 1px solid rgba(30, 43, 69, .1);
       padding: 80px 24px;
     }
 
@@ -571,7 +573,7 @@
 
     .soon-card {
       background: var(--cream);
-      border: 1px dashed rgba(122, 158, 126, .25);
+      border: 1px dashed rgba(30, 43, 69, .25);
       border-radius: var(--radius);
       padding: 28px;
       position: relative;
@@ -590,7 +592,7 @@
       background: var(--warm-white);
       padding: 4px 10px;
       border-radius: 100px;
-      border: 1px solid rgba(122, 158, 126, .15);
+      border: 1px solid rgba(30, 43, 69, .15);
     }
 
     .soon-icon {
@@ -618,7 +620,7 @@
     .modal-overlay {
       position: fixed;
       inset: 0;
-      background: rgba(42, 37, 32, .52);
+      background: rgba(27, 34, 51, .52);
       backdrop-filter: blur(8px);
       z-index: 100;
       display: flex;
@@ -646,7 +648,7 @@
       position: relative;
       transform: translateY(20px) scale(.97);
       transition: transform .3s ease;
-      border: 1px solid rgba(122, 158, 126, .15);
+      border: 1px solid rgba(30, 43, 69, .15);
     }
 
     .modal-overlay.open .modal {
@@ -695,8 +697,8 @@
       letter-spacing: .18em;
       text-transform: uppercase;
       color: var(--sage-deep);
-      background: rgba(122, 158, 126, .12);
-      border: 1px solid rgba(122, 158, 126, .22);
+      background: rgba(30, 43, 69, .12);
+      border: 1px solid rgba(30, 43, 69, .22);
       padding: 5px 12px;
       border-radius: 100px;
       margin-bottom: 14px;
@@ -739,7 +741,7 @@
 
     .info-block {
       background: var(--warm-white);
-      border: 1px solid rgba(122, 158, 126, .12);
+      border: 1px solid rgba(30, 43, 69, .12);
       border-radius: 12px;
       padding: 13px 15px;
     }
@@ -760,8 +762,8 @@
     }
 
     .modal-adapt {
-      background: rgba(122, 158, 126, .08);
-      border: 1px solid rgba(122, 158, 126, .18);
+      background: rgba(30, 43, 69, .08);
+      border: 1px solid rgba(30, 43, 69, .18);
       border-radius: 12px;
       padding: 15px 17px;
       margin-bottom: 22px;
@@ -796,7 +798,7 @@
       color: white;
       border: none;
       border-radius: 100px;
-      font-family: 'DM Sans', sans-serif;
+      font-family: 'Montserrat', sans-serif;
       font-size: 12px;
       font-weight: 500;
       letter-spacing: .08em;
@@ -809,7 +811,7 @@
     .btn-primary:hover {
       background: var(--text-dark);
       transform: translateY(-1px);
-      box-shadow: 0 8px 24px rgba(42, 37, 32, .15);
+      box-shadow: 0 8px 24px rgba(27, 34, 51, .15);
     }
 
     .btn-secondary {
@@ -820,9 +822,9 @@
       padding: 13px 22px;
       background: transparent;
       color: var(--sage-deep);
-      border: 1px solid rgba(122, 158, 126, .35);
+      border: 1px solid rgba(30, 43, 69, .35);
       border-radius: 100px;
-      font-family: 'DM Sans', sans-serif;
+      font-family: 'Montserrat', sans-serif;
       font-size: 12px;
       font-weight: 500;
       letter-spacing: .08em;
@@ -833,7 +835,7 @@
     }
 
     .btn-secondary:hover {
-      background: rgba(122, 158, 126, .08);
+      background: rgba(30, 43, 69, .08);
       border-color: var(--sage);
     }
 
@@ -841,7 +843,7 @@
     footer {
       text-align: center;
       padding: 56px 24px;
-      border-top: 1px solid rgba(122, 158, 126, .1);
+      border-top: 1px solid rgba(30, 43, 69, .1);
     }
 
     .footer-logo {
@@ -894,7 +896,7 @@
       align-items: center;
       justify-content: center;
       gap: 12px;
-      border: 1px solid rgba(122, 158, 126, .15);
+      border: 1px solid rgba(30, 43, 69, .15);
       position: relative;
       overflow: hidden;
       object-fit: cover;
@@ -904,7 +906,7 @@
       content: '';
       position: absolute;
       inset: 0;
-      background: radial-gradient(ellipse 80% 60% at 30% 70%, rgba(122, 158, 126, .2) 0%, transparent 60%);
+      background: radial-gradient(ellipse 80% 60% at 30% 70%, rgba(30, 43, 69, .2) 0%, transparent 60%);
     }
 
     .photo-icon {
@@ -929,7 +931,7 @@
       padding: 20px 22px;
       background: var(--warm-white);
       border-radius: 16px;
-      border: 1px solid rgba(122, 158, 126, .12);
+      border: 1px solid rgba(30, 43, 69, .12);
     }
 
     .bio-name {
@@ -971,7 +973,7 @@
     }
 
     .bio-conviction {
-      background: rgba(122, 158, 126, .07);
+      background: rgba(30, 43, 69, .07);
       border-left: 3px solid var(--sage);
       border-radius: 0 12px 12px 0;
       padding: 20px 24px;
@@ -1019,7 +1021,7 @@
       gap: 14px;
       padding: 14px 18px;
       background: var(--warm-white);
-      border: 1px solid rgba(122, 158, 126, .12);
+      border: 1px solid rgba(30, 43, 69, .12);
       border-radius: 12px;
     }
 
@@ -1046,7 +1048,7 @@
     .valeur-card {
       padding: 20px 18px;
       background: var(--warm-white);
-      border: 1px solid rgba(122, 158, 126, .12);
+      border: 1px solid rgba(30, 43, 69, .12);
       border-radius: 16px;
       text-align: center;
     }
@@ -1148,33 +1150,33 @@
     }
     .pause-note {
       max-width: 1100px; margin: 0 auto 20px; padding: 14px 20px; border-radius: 14px;
-      background: rgba(122, 158, 126, .1); color: var(--sage-deep); font-size: 15px; text-align: center;
+      background: rgba(30, 43, 69, .1); color: var(--sage-deep); font-size: 15px; text-align: center;
     }
     .cal-pause {
       position: absolute; inset: 0; display: flex; align-items: flex-start; justify-content: flex-start;
       padding: 40px 16px; text-align: left; font-family: 'Cormorant Garamond', serif; font-size: 22px;
-      color: var(--sage-deep); background: rgba(250, 247, 242, .85); z-index: 4; pointer-events: none;
+      color: var(--sage-deep); background: rgba(255, 255, 255, .9); z-index: 4; pointer-events: none;
     }
     .pre-section { padding: 100px 24px; background: var(--cream); }
     .pre-inner { max-width: 720px; margin: 0 auto; }
     .pre-form {
       background: white; padding: 40px; border-radius: var(--radius);
-      border: 1px solid rgba(122,158,126,.12); box-shadow: 0 10px 40px rgba(42,37,32,.05);
+      border: 1px solid rgba(30, 43, 69, .12); box-shadow: 0 10px 40px rgba(27, 34, 51, .05);
       display: flex; flex-direction: column; gap: 22px;
     }
     .pre-form label.lbl { display: block; font-size: 15px; font-weight: 500; color: var(--text-dark); margin-bottom: 10px; }
     .pre-form input[type=text], .pre-form input[type=email], .pre-form input[type=tel], .pre-form select, .pre-form textarea {
-      width: 100%; padding: 15px; font-family: 'DM Sans', sans-serif; font-size: 16px;
-      border: 1px solid rgba(122,158,126,.25); border-radius: 12px; background: #fafaf8; color: var(--text-dark);
+      width: 100%; padding: 15px; font-family: 'Montserrat', sans-serif; font-size: 16px;
+      border: 1px solid rgba(30, 43, 69, .25); border-radius: 12px; background: #fafbfc; color: var(--text-dark);
     }
     .pre-form input:focus, .pre-form select:focus, .pre-form textarea:focus { outline: none; border-color: var(--sage); }
     .pre-checks { display: grid; gap: 10px; }
-    .pre-checks label { display: flex; gap: 12px; align-items: center; padding: 12px 14px; border: 1px solid rgba(122,158,126,.2); border-radius: 12px; cursor: pointer; font-size: 15px; color: var(--text-mid); }
+    .pre-checks label { display: flex; gap: 12px; align-items: center; padding: 12px 14px; border: 1px solid rgba(30, 43, 69, .2); border-radius: 12px; cursor: pointer; font-size: 15px; color: var(--text-mid); }
     .pre-checks input { width: 20px; height: 20px; accent-color: var(--sage-deep); flex: none; }
     .pre-row { display: grid; gap: 22px; }
     @media (min-width: 640px) { .pre-row { grid-template-columns: 1fr 1fr; } }
     @media (max-width: 600px) { .pre-form { padding: 26px 20px; } }
-    .salle-section { padding: 100px 24px; background: var(--warm-white); border-top: 1px solid rgba(122,158,126,.1); }
+    .salle-section { padding: 100px 24px; background: var(--warm-white); border-top: 1px solid rgba(30, 43, 69, .1); }
     .salle-inner { max-width: 900px; margin: 0 auto; }
     .salle-card { background: #fff; border-radius: var(--radius); border: 1px solid rgba(122,62,101,.18); border-left: 8px solid #7A3E65; padding: 40px; }
     .salle-card h3 { font-family: 'Cormorant Garamond', serif; font-size: clamp(30px, 6vw, 44px); font-weight: 400; color: #7A3E65; line-height: 1.1; margin-bottom: 14px; }
@@ -1203,11 +1205,6 @@
 
   <!-- HERO -->
   <header>
-    <div class="blob blob-1"></div>
-    <div class="blob blob-2"></div>
-    <div class="blob blob-3"></div>
-    <div class="deco-ring ring-1"></div>
-    <div class="deco-ring ring-2"></div>
     <div class="header-content">
       <div class="logo-tag">Studio Yogapa</div>
       <h1 style="margin: 24px 0;"><img src="logo-studio.png" alt="Studio YOGAPA"
@@ -1251,7 +1248,7 @@
             mouvement reste accessible à chacun.</p>
         </div>
 
-        <p class="bio-text">Enseignante en Activité Physique Adaptée depuis 2015 et en Yoga depuis 2017, mon approche
+        <p class="bio-text">Enseignante en Activité Physique Adaptée depuis 8 ans et en Yoga depuis 2017, mon approche
           combine la rigueur scientifique de l'APA avec la dimension holistique du yoga adapté. Même avec des douleurs, des pathologies ou des limitations, il est possible de retrouver un
           corps fonctionnel et apaisé.</p>
 
@@ -1277,17 +1274,14 @@
 
         <div class="bio-valeurs">
           <div class="valeur-card">
-            <div class="valeur-icon">🤍</div>
             <p class="valeur-titre">Bienveillance</p>
             <p class="valeur-desc">Respect de votre rythme et de vos limites</p>
           </div>
           <div class="valeur-card">
-            <div class="valeur-icon">🎯</div>
             <p class="valeur-titre">Adaptation</p>
             <p class="valeur-desc">Chaque corps est unique, chaque séance aussi</p>
           </div>
           <div class="valeur-card">
-            <div class="valeur-icon">🔬</div>
             <p class="valeur-titre">Professionnalisme</p>
             <p class="valeur-desc">Approche basée sur les sciences et l'expérience</p>
           </div>
@@ -1299,7 +1293,7 @@
 
   <!-- TARIFS -->
   <section class="tarifs-section" id="tarifs"
-    style="padding: 100px 24px; background: var(--warm-white); border-top: 1px solid rgba(122,158,126,.1);">
+    style="padding: 100px 24px; background: var(--warm-white); border-top: 1px solid rgba(30, 43, 69, .1);">
     <div class="tarifs-inner" style="max-width: 1100px; margin: 0 auto;">
       <div style="text-align:center; margin-bottom: 60px;">
         <p class="section-label">Investir en soi</p>
@@ -1309,14 +1303,14 @@
         style="display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px;">
 
         <div class="tarif-card"
-          style="background:var(--cream); padding: 40px; border-radius: var(--radius); border: 1px solid rgba(122,158,126,.15); text-align:center; transition: transform 0.3s ease;">
+          style="background:var(--cream); padding: 40px; border-radius: var(--radius); border: 1px solid rgba(30, 43, 69, .15); text-align:center; transition: transform 0.3s ease;">
           <h3
             style="font-family:'Cormorant Garamond',serif; font-size: 32px; color: var(--text-dark); margin-bottom: 8px;">
             À la séance</h3>
           <p style="font-size:16px; color:var(--text-light); margin-bottom: 24px;">Un cours collectif en visio, APA ou yoga adapté
           </p>
           <div
-            style="font-size: 48px; font-family: 'DM Sans', sans-serif; font-weight: 300; color: var(--sage-deep); margin-bottom: 32px;">
+            style="font-size: 48px; font-family: 'Montserrat', sans-serif; font-weight: 300; color: var(--sage-deep); margin-bottom: 32px;">
             13€ <span style="font-size: 16px; color: var(--text-light);">/ séance</span></div>
           <a href="https://buy.stripe.com/00w3cxbum8Z6g3a7iZaIM04" target="_blank" rel="noopener" class="btn-secondary only-open"
             style="width: 100%;">Acheter une séance</a>
@@ -1325,14 +1319,14 @@
         </div>
 
         <div class="tarif-card"
-          style="background:var(--sage-deep); color: white; padding: 40px; border-radius: var(--radius); position:relative; text-align:center; box-shadow: 0 12px 40px rgba(74,110,79,.2); transition: transform 0.3s ease; transform: scale(1.02);">
+          style="background:var(--sage-deep); color: white; padding: 40px; border-radius: var(--radius); position:relative; text-align:center; box-shadow: 0 12px 40px rgba(30,43,69,.2); transition: transform 0.3s ease; transform: scale(1.02);">
           <div
             style="position: absolute; top: -14px; left: 50%; transform: translateX(-50%); background: var(--clay); color: white; padding: 6px 16px; border-radius: 100px; font-size: 12px; font-weight: 500; text-transform: uppercase;">
             Le plus choisi</div>
           <h3 style="font-family:'Cormorant Garamond',serif; font-size: 32px; margin-bottom: 8px;">Abonnement mensuel</h3>
           <p style="font-size:16px; color:var(--sage-pale); margin-bottom: 24px;">1 cours collectif par semaine au choix, soit 7,50 € le cours · sans engagement, résiliable à tout moment
           </p>
-          <div style="font-size: 48px; font-family: 'DM Sans', sans-serif; font-weight: 300; margin-bottom: 32px;">30€
+          <div style="font-size: 48px; font-family: 'Montserrat', sans-serif; font-weight: 300; margin-bottom: 32px;">30€
             <span style="font-size: 16px; color: var(--sage-pale);">/ mois</span>
           </div>
           <a href="https://buy.stripe.com/eVq28teGy8Z67wEbzfaIM05" target="_blank" rel="noopener" class="btn-primary only-open only-subs"
@@ -1345,7 +1339,7 @@
         </div>
 
         <div class="tarif-card"
-          style="background:var(--cream); padding: 40px; border-radius: var(--radius); border: 1px solid rgba(122,158,126,.15); text-align:center; transition: transform 0.3s ease;">
+          style="background:var(--cream); padding: 40px; border-radius: var(--radius); border: 1px solid rgba(30, 43, 69, .15); text-align:center; transition: transform 0.3s ease;">
           <h3
             style="font-family:'Cormorant Garamond',serif; font-size: 32px; color: var(--text-dark); margin-bottom: 8px;">
             Bilan physique</h3>
@@ -1353,7 +1347,7 @@
             et endurance, et adapter au maximum vos séances · 20 € déduits si vous réservez 5 séances
           </p>
           <div
-            style="font-size: 48px; font-family: 'DM Sans', sans-serif; font-weight: 300; color: var(--sage-deep); margin-bottom: 32px;">
+            style="font-size: 48px; font-family: 'Montserrat', sans-serif; font-weight: 300; color: var(--sage-deep); margin-bottom: 32px;">
             60€</div>
           <a href="https://buy.stripe.com/fZu5kF0PIdfm5ow5aRaIM02" target="_blank" rel="noopener" class="btn-secondary" style="width: 100%;">Payer mon bilan</a>
           <p style="font-size: 14px; color: var(--text-light); margin-top: 14px;">Après le paiement, je vous contacte pour fixer la date.
@@ -1391,7 +1385,7 @@
       </div>
 
       <div
-        style="background: white; padding: 40px; border-radius: var(--radius); border: 1px solid rgba(122,158,126,.1); box-shadow: 0 10px 40px rgba(42,37,32,.05);">
+        style="background: white; padding: 40px; border-radius: var(--radius); border: 1px solid rgba(30, 43, 69, .1); box-shadow: 0 10px 40px rgba(27, 34, 51, .05);">
         <form id="avis-form" action="https://formspree.io/f/xrealwrg" method="POST"
           style="display: flex; flex-direction: column; gap: 24px;">
 
@@ -1400,8 +1394,8 @@
               style="display: block; font-size: 15px; font-weight: 500; color: var(--text-dark); margin-bottom: 10px;">Votre
               Prénom</label>
             <input type="text" name="Prenom" required
-              style="width: 100%; padding: 16px; font-family: 'DM Sans', sans-serif; font-size: 16px; border: 1px solid rgba(122,158,126,.25); border-radius: 12px; background: #fafaf8; outline: none; transition: border-color 0.2s;"
-              onfocus="this.style.borderColor='var(--sage)'" onblur="this.style.borderColor='rgba(122,158,126,.25)'">
+              style="width: 100%; padding: 16px; font-family: 'Montserrat', sans-serif; font-size: 16px; border: 1px solid rgba(30, 43, 69, .25); border-radius: 12px; background: #fafbfc; outline: none; transition: border-color 0.2s;"
+              onfocus="this.style.borderColor='var(--sage)'" onblur="this.style.borderColor='rgba(30, 43, 69, .25)'">
           </div>
 
           <div>
@@ -1409,8 +1403,8 @@
               style="display: block; font-size: 15px; font-weight: 500; color: var(--text-dark); margin-bottom: 10px;">Votre
               Avis</label>
             <textarea name="Avis" rows="5" required
-              style="width: 100%; padding: 16px; font-family: 'DM Sans', sans-serif; font-size: 16px; border: 1px solid rgba(122,158,126,.25); border-radius: 12px; background: #fafaf8; outline: none; resize: vertical; transition: border-color 0.2s;"
-              onfocus="this.style.borderColor='var(--sage)'" onblur="this.style.borderColor='rgba(122,158,126,.25)'"
+              style="width: 100%; padding: 16px; font-family: 'Montserrat', sans-serif; font-size: 16px; border: 1px solid rgba(30, 43, 69, .25); border-radius: 12px; background: #fafbfc; outline: none; resize: vertical; transition: border-color 0.2s;"
+              onfocus="this.style.borderColor='var(--sage)'" onblur="this.style.borderColor='rgba(30, 43, 69, .25)'"
               placeholder="Racontez comment se passent vos séances..."></textarea>
           </div>
 
@@ -1428,7 +1422,7 @@
 
   <!-- COMMENT CA MARCHE -->
   <section class="how-section"
-    style="padding: 100px 24px; background: var(--warm-white); border-top: 1px solid rgba(122, 158, 126, .1); border-bottom: 1px solid rgba(122, 158, 126, .1);">
+    style="padding: 100px 24px; background: var(--warm-white); border-top: 1px solid rgba(30, 43, 69, .1); border-bottom: 1px solid rgba(30, 43, 69, .1);">
     <div style="max-width: 1100px; margin: 0 auto;">
       <div style="text-align:center; margin-bottom: 60px;">
         <p class="section-label">Le studio en ligne</p>
@@ -1438,11 +1432,11 @@
         style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-top: 20px;">
         <!-- Etape 1 -->
         <div
-          style="background: var(--cream); border: 1px dashed rgba(122, 158, 126, .25); border-radius: var(--radius); padding: 40px 30px; text-align: center; position: relative; margin-top: 20px;">
+          style="background: var(--cream); border: 1px dashed rgba(30, 43, 69, .25); border-radius: var(--radius); padding: 40px 30px; text-align: center; position: relative; margin-top: 20px;">
           <div
             style="position: absolute; top: -20px; left: 50%; transform: translateX(-50%); width: 40px; height: 40px; background: var(--sage-deep); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Cormorant Garamond', serif; font-size: 24px; z-index: 1;">
             1</div>
-          <div style="font-size: 40px; margin-bottom: 16px;">🎟️</div>
+          
           <h3
             style="font-family: 'Cormorant Garamond', serif; font-size: 26px; color: var(--text-dark); margin-bottom: 12px;">
             Je réserve ma séance</h3>
@@ -1451,11 +1445,11 @@
         </div>
         <!-- Etape 2 -->
         <div
-          style="background: var(--cream); border: 1px dashed rgba(122, 158, 126, .25); border-radius: var(--radius); padding: 40px 30px; text-align: center; position: relative; margin-top: 20px;">
+          style="background: var(--cream); border: 1px dashed rgba(30, 43, 69, .25); border-radius: var(--radius); padding: 40px 30px; text-align: center; position: relative; margin-top: 20px;">
           <div
             style="position: absolute; top: -20px; left: 50%; transform: translateX(-50%); width: 40px; height: 40px; background: var(--sage-deep); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Cormorant Garamond', serif; font-size: 24px; z-index: 1;">
             2</div>
-          <div style="font-size: 40px; margin-bottom: 16px;">📧</div>
+          
           <h3
             style="font-family: 'Cormorant Garamond', serif; font-size: 26px; color: var(--text-dark); margin-bottom: 12px;">
             Je reçois le lien</h3>
@@ -1464,11 +1458,11 @@
         </div>
         <!-- Etape 3 -->
         <div
-          style="background: var(--cream); border: 1px dashed rgba(122, 158, 126, .25); border-radius: var(--radius); padding: 40px 30px; text-align: center; position: relative; margin-top: 20px;">
+          style="background: var(--cream); border: 1px dashed rgba(30, 43, 69, .25); border-radius: var(--radius); padding: 40px 30px; text-align: center; position: relative; margin-top: 20px;">
           <div
             style="position: absolute; top: -20px; left: 50%; transform: translateX(-50%); width: 40px; height: 40px; background: var(--sage-deep); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Cormorant Garamond', serif; font-size: 24px; z-index: 1;">
             3</div>
-          <div style="font-size: 40px; margin-bottom: 16px;">🧘‍♀️</div>
+          
           <h3
             style="font-family: 'Cormorant Garamond', serif; font-size: 26px; color: var(--text-dark); margin-bottom: 12px;">
             Je pratique chez moi</h3>
@@ -1597,7 +1591,7 @@
       <div style="display: flex; flex-direction: column; gap: 16px;">
 
         <details
-          style="background: var(--cream); border: 1px solid rgba(122, 158, 126, .15); border-radius: 16px; padding: 20px 24px; cursor: pointer;">
+          style="background: var(--cream); border: 1px solid rgba(30, 43, 69, .15); border-radius: 16px; padding: 20px 24px; cursor: pointer;">
           <summary
             style="font-family: 'Cormorant Garamond', serif; font-size: 24px; color: var(--text-dark); list-style: none; font-weight: 500; display: flex; justify-content: space-between; align-items: center;">
             <span style="flex: 1;">Je n'ai jamais fait de yoga ou d'APA, est-ce pour moi ?</span>
@@ -1605,7 +1599,7 @@
               style="color: var(--sage); font-size: 24px; line-height: 1; margin-left: 10px;">+</span>
           </summary>
           <div
-            style="margin-top: 16px; padding-top: 16px; border-top: 1px dashed rgba(122, 158, 126, .2); font-size: 16px; color: var(--text-mid); line-height: 1.7; font-family: 'DM Sans', sans-serif;">
+            style="margin-top: 16px; padding-top: 16px; border-top: 1px dashed rgba(30, 43, 69, .2); font-size: 16px; color: var(--text-mid); line-height: 1.7; font-family: 'Montserrat', sans-serif;">
             Absolument. Les cours (notamment l'Activité Physique Adaptée) sont conçus pour s'adapter à vous, peu importe
             votre âge ou votre souplesse. Nous adaptons systématiquement les postures en fonction de vos capacités, avec
             bienveillance et douceur.
@@ -1613,7 +1607,7 @@
         </details>
 
         <details
-          style="background: var(--cream); border: 1px solid rgba(122, 158, 126, .15); border-radius: 16px; padding: 20px 24px; cursor: pointer;">
+          style="background: var(--cream); border: 1px solid rgba(30, 43, 69, .15); border-radius: 16px; padding: 20px 24px; cursor: pointer;">
           <summary
             style="font-family: 'Cormorant Garamond', serif; font-size: 24px; color: var(--text-dark); list-style: none; font-weight: 500; display: flex; justify-content: space-between; align-items: center;">
             <span style="flex: 1;">De quel matériel aurai-je besoin ?</span>
@@ -1621,7 +1615,7 @@
               style="color: var(--sage); font-size: 24px; line-height: 1; margin-left: 10px;">+</span>
           </summary>
           <div
-            style="margin-top: 16px; padding-top: 16px; border-top: 1px dashed rgba(122, 158, 126, .2); font-size: 16px; color: var(--text-mid); line-height: 1.7; font-family: 'DM Sans', sans-serif;">
+            style="margin-top: 16px; padding-top: 16px; border-top: 1px dashed rgba(30, 43, 69, .2); font-size: 16px; color: var(--text-mid); line-height: 1.7; font-family: 'Montserrat', sans-serif;">
             Il vous suffira le plus souvent d'un tapis de yoga (ou de gymnastique), d'une tenue confortable, et
             éventuellement d'une chaise pour certains étirements. Un ordinateur, une tablette ou un smartphone connecté
             à Internet permettent de suivre facilement la séance.
@@ -1629,7 +1623,7 @@
         </details>
 
         <details
-          style="background: var(--cream); border: 1px solid rgba(122, 158, 126, .15); border-radius: 16px; padding: 20px 24px; cursor: pointer;">
+          style="background: var(--cream); border: 1px solid rgba(30, 43, 69, .15); border-radius: 16px; padding: 20px 24px; cursor: pointer;">
           <summary
             style="font-family: 'Cormorant Garamond', serif; font-size: 24px; color: var(--text-dark); list-style: none; font-weight: 500; display: flex; justify-content: space-between; align-items: center;">
             <span style="flex: 1;">Quelle est la politique d'annulation ?</span>
@@ -1637,14 +1631,14 @@
               style="color: var(--sage); font-size: 24px; line-height: 1; margin-left: 10px;">+</span>
           </summary>
           <div
-            style="margin-top: 16px; padding-top: 16px; border-top: 1px dashed rgba(122, 158, 126, .2); font-size: 16px; color: var(--text-mid); line-height: 1.7; font-family: 'DM Sans', sans-serif;">
+            style="margin-top: 16px; padding-top: 16px; border-top: 1px dashed rgba(30, 43, 69, .2); font-size: 16px; color: var(--text-mid); line-height: 1.7; font-family: 'Montserrat', sans-serif;">
             Afin de bien nous organiser, vous pouvez annuler sans frais votre séance jusqu'à 24h avant le début du
             cours. En cas d'annulation tardive ou d'absence, le cours sera dû ou considéré comme effectué.
           </div>
         </details>
 
         <details
-          style="background: var(--cream); border: 1px solid rgba(122, 158, 126, .15); border-radius: 16px; padding: 20px 24px; cursor: pointer;">
+          style="background: var(--cream); border: 1px solid rgba(30, 43, 69, .15); border-radius: 16px; padding: 20px 24px; cursor: pointer;">
           <summary
             style="font-family: 'Cormorant Garamond', serif; font-size: 24px; color: var(--text-dark); list-style: none; font-weight: 500; display: flex; justify-content: space-between; align-items: center;">
             <span style="flex: 1;">Comment utiliser mon abonnement ?</span>
@@ -1652,7 +1646,7 @@
               style="color: var(--sage); font-size: 24px; line-height: 1; margin-left: 10px;">+</span>
           </summary>
           <div
-            style="margin-top: 16px; padding-top: 16px; border-top: 1px dashed rgba(122, 158, 126, .2); font-size: 16px; color: var(--text-mid); line-height: 1.7; font-family: 'DM Sans', sans-serif;">
+            style="margin-top: 16px; padding-top: 16px; border-top: 1px dashed rgba(30, 43, 69, .2); font-size: 16px; color: var(--text-mid); line-height: 1.7; font-family: 'Montserrat', sans-serif;">
             Lorsque votre abonnement est actif, il vous suffit de cliquer sur le cours
             qui vous intéresse dans le planning (ci-dessus) puis de réserver votre place par e-mail en cliquant sur le
             bouton prévu à cet effet.
@@ -1660,7 +1654,7 @@
         </details>
 
         <details
-          style="background: var(--cream); border: 1px solid rgba(122, 158, 126, .15); border-radius: 16px; padding: 20px 24px; cursor: pointer;">
+          style="background: var(--cream); border: 1px solid rgba(30, 43, 69, .15); border-radius: 16px; padding: 20px 24px; cursor: pointer;">
           <summary
             style="font-family: 'Cormorant Garamond', serif; font-size: 24px; color: var(--text-dark); list-style: none; font-weight: 500; display: flex; justify-content: space-between; align-items: center;">
             <span style="flex: 1;">Sur quelle application se font les cours (Zoom, etc.) ?</span>
@@ -1668,7 +1662,7 @@
               style="color: var(--sage); font-size: 24px; line-height: 1; margin-left: 10px;">+</span>
           </summary>
           <div
-            style="margin-top: 16px; padding-top: 16px; border-top: 1px dashed rgba(122, 158, 126, .2); font-size: 16px; color: var(--text-mid); line-height: 1.7; font-family: 'DM Sans', sans-serif;">
+            style="margin-top: 16px; padding-top: 16px; border-top: 1px dashed rgba(30, 43, 69, .2); font-size: 16px; color: var(--text-mid); line-height: 1.7; font-family: 'Montserrat', sans-serif;">
             Nous utilisons généralement un outil de visioconférence sécurisé tel que Zoom ou Google Meet. Il n'est pas
             nécessaire de créer un profil : vous cliquez simplement sur le lien que nous vous envoyons et la fenêtre
             vidéo s'ouvre !
@@ -1696,7 +1690,7 @@
 
   <!-- FOOTER -->
   <footer
-    style="background: var(--warm-white); padding: 80px 24px 40px; border-top: 1px solid rgba(122, 158, 126, .1);">
+    style="background: var(--warm-white); padding: 80px 24px 40px; border-top: 1px solid rgba(30, 43, 69, .1);">
     <div
       style="max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; margin-bottom: 60px; text-align: left;">
 
@@ -1706,7 +1700,7 @@
         </div>
         <p class="footer-sub"
           style="font-size: 14px; color: var(--text-mid); line-height: 1.6; text-transform: none; letter-spacing: normal; text-align: left;">
-          Studio en ligne d'Activité Physique Adaptée & Yoga Adapté. Bougez en toute bienveillance depuis chez vous.
+          Studio d'Activité Physique Adaptée & Yoga Adapté. En visio et à Carcassonne.
         </p>
       </div>
 
@@ -1714,10 +1708,10 @@
         <h4
           style="font-family: 'Cormorant Garamond', serif; font-size: 24px; font-weight: 300; margin-bottom: 20px; color: var(--text-dark);">
           Contact</h4>
-        <p style="font-size: 15px; color: var(--text-mid); margin-bottom: 12px;">📧 manon.yogapa@gmail.com</p>
-        <p style="font-size: 15px; color: var(--text-mid);">📍 Visio (France & International)</p>
+        <p style="font-size: 15px; color: var(--text-mid); margin-bottom: 12px;">manon.yogapa@gmail.com</p>
+        <p style="font-size: 15px; color: var(--text-mid);">Visio (France & international) · Carcassonne</p>
         <p style="font-size: 15px; margin-top: 12px;"><a href="index.html"
-            style="color: var(--sage-deep); text-decoration: none; font-weight: 500;">🌐 yogapa.fr</a></p>
+            style="color: var(--sage-deep); text-decoration: none; font-weight: 500;">yogapa.fr</a></p>
       </div>
 
       <div>
@@ -1725,16 +1719,16 @@
           style="font-family: 'Cormorant Garamond', serif; font-size: 24px; font-weight: 300; margin-bottom: 20px; color: var(--text-dark);">
           Réseaux Sociaux</h4>
         <a href="https://instagram.com/manon_yogapa" target="_blank" rel="noopener"
-          style="display: block; font-size: 15px; color: var(--sage-deep); text-decoration: none; font-weight: 500;">📸
+          style="display: block; font-size: 15px; color: var(--sage-deep); text-decoration: none; font-weight: 500;">
           Instagram</a>
         <a href="https://www.facebook.com/profile.php?id=61596625540800" target="_blank" rel="noopener"
-          style="display: block; font-size: 15px; color: var(--sage-deep); text-decoration: none; font-weight: 500; margin-top: 10px;">👍
+          style="display: block; font-size: 15px; color: var(--sage-deep); text-decoration: none; font-weight: 500; margin-top: 10px;">
           Facebook</a>
       </div>
 
     </div>
 
-    <div style="text-align: center; border-top: 1px solid rgba(122, 158, 126, .15); padding-top: 30px;">
+    <div style="text-align: center; border-top: 1px solid rgba(30, 43, 69, .15); padding-top: 30px;">
       <p style="font-size: 13px; color: var(--text-light);">© 2026 Studio YOGAPA par Manon. Tous droits réservés.</p>
       <div style="margin-top: 16px; display: flex; justify-content: center; gap: 24px;">
         <a href="mentions-legales.html"
@@ -1960,19 +1954,19 @@
         COURS.forEach(c => {
           if (c.jour !== d) return;
           if (date < launchLundi || enPause) return;
-          if (c.debut && date < c.debut) return;
+          const avantDebut = c.debut && date < c.debut;
           const topPx = (c.heureDebut - HEURE_DEBUT) * SLOT_H;
           const height = (c.heureFin - c.heureDebut) * SLOT_H - 4;
           const timeStr = hToStr(c.heureDebut) + '–' + hToStr(c.heureFin);
 
           const block = document.createElement('div');
-          block.className = `cours-block ${c.type}`;
+          block.className = `cours-block ${c.type}${avantDebut ? ' bientot' : ''}`;
           block.style.cssText = `top:${topPx + 2}px;height:${height}px;`;
           const estDecouverte = c.decouverte && sameDay(date, c.decouverte);
           block.innerHTML = `
         <div class="cours-block-name">${c.nom}</div>
         <div class="cours-block-time">${timeStr}</div>
-        <div class="cours-block-places">${c.salle ? (estDecouverte ? '✨ Découverte · Carcassonne' : '📍 À Carcassonne') : c.places + ' places max'}</div>
+        <div class="cours-block-places">${c.salle ? (avantDebut ? 'Dès le 5 janvier' : estDecouverte ? '✨ Découverte · Carcassonne' : '📍 À Carcassonne') : c.places + ' places max'}</div>
       `;
           if (c.salle) {
             block.title = 'Cours en salle au Hangar Blanc, Carcassonne';

@@ -65,19 +65,19 @@
            1. Couleurs & réglages généraux
            ========================================================= */
         :root {
-            --fond: #FAF7F2;
-            --fond-2: #F3EDE3;
-            --sable: #E8DCC4;
-            --terracotta: #B08A6E;
-            --terracotta-fonce: #8E6A50;
-            --terracotta-clair: #D9C3AF;
-            --sauge: #8F9E86;
-            --sauge-clair: #E4E9DF;
-            --texte: #3F3830;
-            --texte-2: #5E5248;
+            --fond: #FFFFFF;
+            --fond-2: #F4F6F9;
+            --sable: #DDE3EC;
+            --terracotta: #1E2B45;
+            --terracotta-fonce: #141D31;
+            --terracotta-clair: #C9D1DE;
+            --sauge: #2E6F8E;
+            --sauge-clair: #E6EEF3;
+            --texte: #1B2233;
+            --texte-2: #4A5468;
             --blanc: #FFFFFF;
-            --rayon: 20px;
-            --ombre: 0 10px 30px rgba(63, 56, 48, .08);
+            --rayon: 18px;
+            --ombre: 0 10px 30px rgba(27, 34, 51, .07);
             --max: 1180px;
             --header-h: 72px;
         }
@@ -140,8 +140,8 @@
             transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
             text-align: center;
         }
-        .btn-primary { background: var(--terracotta-fonce); color: #fff; box-shadow: 0 8px 20px rgba(142, 106, 80, .28); }
-        .btn-primary:hover { background: #7A5A43; transform: translateY(-2px); }
+        .btn-primary { background: var(--terracotta-fonce); color: #fff; box-shadow: 0 8px 20px rgba(30, 43, 69, .28); }
+        .btn-primary:hover { background: #141D31; transform: translateY(-2px); }
         .btn-outline { border-color: var(--terracotta); color: var(--terracotta-fonce); background: transparent; }
         .btn-outline:hover { background: var(--terracotta); color: #fff; }
 
@@ -153,13 +153,13 @@
             inset: 0 0 auto 0;
             height: var(--header-h);
             z-index: 1000;
-            background: rgba(250, 247, 242, .92);
+            background: rgba(255, 255, 255, .92);
             backdrop-filter: blur(10px);
             -webkit-backdrop-filter: blur(10px);
             border-bottom: 1px solid transparent;
             transition: border-color .3s, box-shadow .3s;
         }
-        .header.scrolled { border-color: var(--sable); box-shadow: 0 4px 18px rgba(63, 56, 48, .06); }
+        .header.scrolled { border-color: var(--sable); box-shadow: 0 4px 18px rgba(27, 34, 51, .06); }
         .header .container { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 
         .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
@@ -203,7 +203,7 @@
         @media (min-width: 700px) {
             .brand span { display: block; }
             .header-cta { display: inline-flex; min-height: 44px; padding: 8px 20px; font-size: .9rem; }
-            .mobile-menu { left: auto; width: 420px; box-shadow: -10px 0 30px rgba(63, 56, 48, .1); }
+            .mobile-menu { left: auto; width: 420px; box-shadow: -10px 0 30px rgba(27, 34, 51, .1); }
         }
 
         /* =========================================================
@@ -233,7 +233,7 @@
         .hero-photo img {
             width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 40%;
             border-radius: 220px 220px var(--rayon) var(--rayon);
-            box-shadow: 0 24px 50px rgba(63, 56, 48, .18);
+            box-shadow: 0 24px 50px rgba(27, 34, 51, .18);
         }
         .hero-badge {
             position: absolute; left: -6px; bottom: 22px;
@@ -261,11 +261,11 @@
         .need {
             background: #fff; border-radius: var(--rayon); padding: 24px;
             display: flex; gap: 16px; align-items: flex-start;
-            border: 1px solid #EFE7DB;
+            border: 1px solid #E3E7EE;
         }
         .need .icon {
             flex: none; width: 52px; height: 52px; border-radius: 50%;
-            background: var(--sauge-clair); color: #5F6F57;
+            background: var(--sauge-clair); color: #2E6F8E;
             display: grid; place-items: center;
         }
         .need .icon svg { width: 26px; height: 26px; }
@@ -292,7 +292,7 @@
         }
         .step h3 { margin-bottom: 6px; }
         .step p { color: var(--texte-2); font-size: .95rem; }
-        .step .tag { display: inline-block; margin-top: 12px; font-size: .78rem; font-weight: 600; color: #5F6F57; background: var(--sauge-clair); padding: 4px 10px; border-radius: 999px; }
+        .step .tag { display: inline-block; margin-top: 12px; font-size: .78rem; font-weight: 600; color: #2E6F8E; background: var(--sauge-clair); padding: 4px 10px; border-radius: 999px; }
 
         /* =========================================================
            6. Prestations
@@ -307,7 +307,7 @@
         .chip { font-size: .76rem; font-weight: 600; background: var(--fond-2); color: var(--terracotta-fonce); padding: 4px 10px; border-radius: 999px; }
         .service p { color: var(--texte-2); font-size: .95rem; }
 
-        details.more { margin: 14px 0 18px; border-top: 1px solid #EFE7DB; padding-top: 12px; }
+        details.more { margin: 14px 0 18px; border-top: 1px solid #E3E7EE; padding-top: 12px; }
         details.more summary {
             cursor: pointer; list-style: none; font-weight: 600; font-size: .9rem; color: var(--terracotta-fonce);
             display: flex; align-items: center; gap: 6px; min-height: 36px;
@@ -332,7 +332,7 @@
 
         .price {
             background: #fff; border-radius: var(--rayon); padding: 26px 24px;
-            border: 1px solid #EFE7DB; display: flex; flex-direction: column; position: relative;
+            border: 1px solid #E3E7EE; display: flex; flex-direction: column; position: relative;
         }
         .price.featured { border: 2px solid var(--terracotta); box-shadow: var(--ombre); }
         .price .ribbon {
@@ -346,7 +346,7 @@
         .amount { font-family: 'Cormorant Garamond', serif; font-size: 2.4rem; font-weight: 600; color: var(--terracotta-fonce); line-height: 1.1; margin: 12px 0 4px; }
         .amount small { font-family: 'Montserrat', sans-serif; font-size: .85rem; font-weight: 500; color: var(--texte-2); }
         .price table { width: 100%; border-collapse: collapse; margin: 10px 0 18px; font-size: .88rem; }
-        .price th, .price td { padding: 8px 4px; border-bottom: 1px solid #F1EBE1; text-align: left; }
+        .price th, .price td { padding: 8px 4px; border-bottom: 1px solid #EEF1F6; text-align: left; }
         .price thead th { font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; color: var(--texte-2); }
         .price tbody th { font-weight: 500; color: var(--texte-2); }
         .price td { text-align: right; font-weight: 600; white-space: nowrap; }
@@ -389,7 +389,7 @@
         .about-text .quote-big { font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; font-style: italic; color: var(--terracotta-fonce); line-height: 1.3; margin: 6px 0 18px; }
         .certifs { display: grid; gap: 10px; margin: 22px 0; }
         @media (min-width: 600px) { .certifs { grid-template-columns: 1fr 1fr; } }
-        .certifs li { background: #fff; border: 1px solid #EFE7DB; border-radius: 14px; padding: 12px 14px; font-size: .9rem; display: flex; gap: 10px; align-items: center; line-height: 1.4; }
+        .certifs li { background: #fff; border: 1px solid #E3E7EE; border-radius: 14px; padding: 12px 14px; font-size: .9rem; display: flex; gap: 10px; align-items: center; line-height: 1.4; }
         .certifs svg { flex: none; width: 22px; height: 22px; color: var(--terracotta-fonce); }
         .values { display: grid; gap: 6px; }
         .values p { margin: 0; }
@@ -399,7 +399,7 @@
            ========================================================= */
         .faq-section { background: var(--fond-2); }
         .faq { max-width: 820px; margin: 0 auto; display: grid; gap: 12px; }
-        .faq details { background: #fff; border-radius: 16px; border: 1px solid #EFE7DB; }
+        .faq details { background: #fff; border-radius: 16px; border: 1px solid #E3E7EE; }
         .faq summary {
             cursor: pointer; list-style: none; padding: 18px 60px 18px 20px; position: relative;
             font-weight: 600; font-size: 1rem; line-height: 1.45;
@@ -419,8 +419,8 @@
            ========================================================= */
         .social { background: linear-gradient(135deg, var(--terracotta) 0%, var(--terracotta-fonce) 100%); color: #fff; }
         .social h2 { color: #fff; }
-        .social .eyebrow { color: #F7EFE7; }
-        .social .section-head p { color: #F7EFE7; }
+        .social .eyebrow { color: #F4F6F9; }
+        .social .section-head p { color: #F4F6F9; }
         .social-grid { display: grid; gap: 14px; }
         @media (min-width: 800px) { .social-grid { grid-template-columns: repeat(3, 1fr); } }
         .social-card {
@@ -441,7 +441,7 @@
         .quick-contact { display: grid; gap: 12px; align-content: start; }
         .quick-contact a, .quick-contact .card {
             display: flex; gap: 14px; align-items: center; text-decoration: none;
-            background: #fff; border: 1px solid #EFE7DB; border-radius: 16px; padding: 16px 18px;
+            background: #fff; border: 1px solid #E3E7EE; border-radius: 16px; padding: 16px 18px;
         }
         .quick-contact a:hover { border-color: var(--terracotta); }
         .quick-contact .icon { flex: none; width: 46px; height: 46px; border-radius: 50%; background: var(--fond-2); color: var(--terracotta-fonce); display: grid; place-items: center; }
@@ -459,7 +459,7 @@
         label { display: block; font-weight: 600; font-size: .9rem; margin-bottom: 6px; }
         input, select, textarea {
             width: 100%; font: 400 16px 'Montserrat', sans-serif; color: var(--texte);
-            padding: 13px 14px; border: 1.5px solid #E2D7C7; border-radius: 12px; background: var(--fond);
+            padding: 13px 14px; border: 1.5px solid #DDE3EC; border-radius: 12px; background: var(--fond);
         }
         input:focus, select:focus, textarea:focus { outline: none; border-color: var(--terracotta); background: #fff; }
         textarea { min-height: 130px; resize: vertical; }
@@ -474,14 +474,14 @@
         /* =========================================================
            14. Pied de page & barre d'action mobile
            ========================================================= */
-        footer.site-footer { background: var(--texte); color: #E9E2D7; padding: 56px 0 110px; }
+        footer.site-footer { background: var(--texte); color: #E3E7EE; padding: 56px 0 110px; }
         .footer-grid { display: grid; gap: 28px; }
         @media (min-width: 800px) { .footer-grid { grid-template-columns: 1.4fr 1fr 1fr; } }
         @media (min-width: 1000px) { footer.site-footer { padding-bottom: 40px; } }
         .site-footer h3 { color: #fff; font-size: 1.4rem; margin-bottom: 10px; }
         .site-footer h4 { color: #fff; font-size: .82rem; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 12px; }
         .site-footer p, .site-footer li { font-size: .9rem; line-height: 1.9; }
-        .site-footer a { text-decoration: none; color: #E9E2D7; }
+        .site-footer a { text-decoration: none; color: #E3E7EE; }
         .site-footer a:hover { color: #fff; text-decoration: underline; }
         .footer-bottom { border-top: 1px solid rgba(255, 255, 255, .15); margin-top: 32px; padding-top: 20px; font-size: .82rem; opacity: .8; }
 
@@ -489,7 +489,7 @@
             position: fixed; left: 0; right: 0; bottom: 0; z-index: 900;
             display: grid; grid-template-columns: auto 1fr; gap: 10px;
             padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
-            background: rgba(250, 247, 242, .97); backdrop-filter: blur(8px);
+            background: rgba(255, 255, 255, .97); backdrop-filter: blur(8px);
             border-top: 1px solid var(--sable);
             transform: translateY(110%); transition: transform .3s ease;
         }
@@ -509,6 +509,11 @@
         .launch-pill:hover { background: var(--fond-2); }
 
         /* Apparition douce au défilement (désactivée si l'utilisateur préfère moins d'animations) */
+        .nouveau-salle { display:block; margin-top: 28px; padding: 26px 28px; border-radius: var(--rayon); background:#fff; border:1px solid rgba(122,62,101,.2); border-left: 6px solid #7A3E65; text-decoration:none; color: var(--texte); box-shadow: var(--ombre); }
+        .nouveau-salle .ns-tag { display:block; font-size:.75rem; letter-spacing:.14em; text-transform:uppercase; color:#7A3E65; font-weight:600; margin-bottom:6px; }
+        .nouveau-salle strong { display:block; font-family:'Cormorant Garamond',serif; font-size:1.7rem; font-weight:600; color:#7A3E65; margin-bottom:6px; }
+        .nouveau-salle .ns-txt { display:block; color: var(--texte-2); line-height:1.6; font-size:.95rem; }
+        .nouveau-salle .ns-lien { display:inline-block; margin-top:10px; color:#7A3E65; font-weight:600; font-size:.95rem; }
         .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
         .js .reveal.visible { opacity: 1; transform: none; }
         @media (prefers-reduced-motion: reduce) {
@@ -580,7 +585,7 @@
         <section class="hero" id="accueil">
             <div class="container">
                 <div>
-                    <a class="launch-pill only-pre" href="studio-yogapa.html#preinscription">✨ Nouveau : studio en ligne, ouverture le 7 décembre · 1er cours offert aux pré-inscrits →</a><br>
+                    <a class="launch-pill only-pre" href="studio-yogapa.html#preinscription">✨ Nouveau : studio en ligne dès le 7 décembre · cours santé de la femme à Carcassonne en janvier →</a><br>
                     <span class="eyebrow">Activité Physique Adaptée & Yoga Adapté</span>
                     <h1>Retrouver le <em>mouvement</em>, même avec des douleurs ou une pathologie</h1>
                     <p class="lead">Je m'appelle Manon, enseignante en Activité Physique Adaptée et en Yoga Adapté.
@@ -604,7 +609,7 @@
                 <div class="hero-photo">
                     <img src="img/manon-2026.webp" alt="Manon Monin, enseignante en Activité Physique Adaptée et en Yoga Adapté, souriante en extérieur"
                         width="900" height="900" fetchpriority="high">
-                    <div class="hero-badge"><strong>Depuis 2015</strong>au service du mouvement</div>
+                    <div class="hero-badge"><strong>8 ans</strong>d'expérience en APA</div>
                 </div>
             </div>
         </section>
@@ -909,6 +914,12 @@
                         <p>Disponible sur les abonnements.</p>
                     </div>
                 </div>
+                <a class="nouveau-salle reveal" href="studio-yogapa.html#carcassonne">
+                    <span class="ns-tag">Nouveau en janvier 2027 · à Carcassonne</span>
+                    <strong>Cours santé de la femme</strong>
+                    <span class="ns-txt">Pour les femmes qui vivent avec des troubles gynécologiques (endométriose, SMOP ex-SOPK, adénomyose…). Le mardi de 18h30 à 19h30 au Hangar Blanc · 15 € la séance ou 110 € le trimestre · séance découverte le 5 janvier à 5 €.</span>
+                    <span class="ns-lien">Voir le cours →</span>
+                </a>
             </div>
         </section>
 
@@ -953,7 +964,7 @@
                     <span class="eyebrow">À propos</span>
                     <h2>Manon Monin</h2>
                     <p class="quote-big">« Le mouvement est un droit, pas un privilège. »</p>
-                    <p>Enseignante en Activité Physique Adaptée depuis 2015 et professeure de yoga depuis 2017,
+                    <p>Enseignante en Activité Physique Adaptée depuis 8 ans, auprès des personnes en situation de handicap depuis 2015 et professeure de yoga depuis 2017,
                         j'accompagne les personnes qui pensent que bouger n'est plus possible pour elles.</p>
                     <p>Même avec des douleurs, une pathologie ou des limitations, il est possible de retrouver un corps
                         fonctionnel et apaisé. Mon approche associe la rigueur scientifique de l'APA et la dimension
