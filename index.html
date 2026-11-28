@@ -510,6 +510,13 @@
         .launch-pill:hover { background: var(--fond-2); }
 
         /* Apparition douce au défilement (désactivée si l'utilisateur préfère moins d'animations) */
+        .galerie { display:grid; gap:14px; grid-template-columns: 1fr 1fr; }
+        @media (min-width: 900px) { .galerie { grid-template-columns: repeat(4, 1fr); grid-auto-rows: 230px; } .galerie .g-big { grid-column: span 2; grid-row: span 2; } }
+        .galerie figure { margin:0; position:relative; border-radius: 16px; overflow:hidden; background:#E3E7EE; aspect-ratio: 4/5; }
+        @media (min-width: 900px) { .galerie figure { aspect-ratio:auto; } }
+        @media (max-width: 899px) { .galerie .g-big { grid-column: 1 / -1; aspect-ratio: 4/3; } }
+        .galerie img { width:100%; height:100%; object-fit:cover; display:block; }
+        .galerie figcaption { position:absolute; left:0; right:0; bottom:0; padding:28px 14px 12px; color:#fff; font-size:.85rem; font-weight:500; background:linear-gradient(transparent, rgba(20,29,49,.75)); }
         .studio-box { margin-top: 28px; padding: 28px; border-radius: var(--rayon); background: var(--fond-2); border: 1px solid #E3E7EE; }
         .studio-box h3 { font-family:'Cormorant Garamond',serif; font-size:1.8rem; font-weight:600; margin:4px 0 6px; color: var(--texte); }
         .studio-box p { color: var(--texte-2); }
@@ -828,6 +835,24 @@
                             </div>
                         </article>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== EN SÉANCE ===================== -->
+        <section id="seances" class="galerie-sec">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">En séance</span>
+                    <h2>Un aperçu de mes accompagnements</h2>
+                    <p>En résidence, en salle, en extérieur ou à domicile : chaque séance s'adapte aux personnes présentes.</p>
+                </div>
+                <div class="galerie">
+                    <figure class="g-big reveal"><img src="img/cours-seniors-chaise.webp" alt="Manon guide un groupe de seniors en étirements sur chaise, en résidence" loading="lazy"><figcaption>Cours seniors sur chaise, en résidence</figcaption></figure>
+                    <figure class="reveal"><img src="img/marche-afghane-canal.webp" alt="Deux participantes en marche afghane au bord du canal" loading="lazy"><figcaption>Marche afghane au bord du canal</figcaption></figure>
+                    <figure class="reveal"><img src="img/seance-mobilite-baton.webp" alt="Trois participantes en exercice de mobilité avec un bâton" loading="lazy"><figcaption>Mobilité et équilibre avec bâton</figcaption></figure>
+                    <figure class="reveal"><img src="img/yoga-adapte-sangle.webp" alt="Posture de yoga adapté avec une sangle" loading="lazy"><figcaption>Yoga adapté avec sangle</figcaption></figure>
+                    <figure class="reveal"><img src="img/relaxation-fin-de-seance.webp" alt="Participants allongés pour la relaxation de fin de séance" loading="lazy"><figcaption>Relaxation de fin de séance</figcaption></figure>
                 </div>
             </div>
         </section>
