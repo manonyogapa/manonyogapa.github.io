@@ -371,6 +371,10 @@
            9. Témoignages (section prête, à activer)
            ========================================================= */
         .testimonials { background: var(--fond-2); }
+        .testimonials .quotes { max-width: 900px; margin: 0 auto; }
+        @media (min-width: 800px) { .testimonials .quotes { grid-template-columns: 1.6fr 1fr; align-items: start; } }
+        .reco { font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; color: var(--sauge); margin-bottom: 10px; }
+        .avis-lien { text-align: center; margin-top: 22px; }
         .quotes { display: grid; gap: 18px; }
         @media (min-width: 800px) { .quotes { grid-template-columns: repeat(3, 1fr); } }
         .quote { background: #fff; border-radius: var(--rayon); padding: 24px; box-shadow: var(--ombre); }
@@ -946,29 +950,25 @@
              1. remplacez les 3 avis ci-dessous par de VRAIS avis (avec l'accord des personnes) ;
              2. supprimez le mot « hidden » dans la balise <section> juste en dessous.
         -->
-        <section class="testimonials" id="avis" hidden>
+        <section class="testimonials" id="avis">
             <div class="container">
                 <div class="section-head">
                     <span class="eyebrow">Témoignages</span>
-                    <h2>Ils et elles ont retrouvé le mouvement</h2>
+                    <h2>Ce qu'en disent les personnes que j'accompagne</h2>
                 </div>
                 <div class="quotes">
                     <blockquote class="quote">
-                        <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
-                        <p>« Texte de l'avis n°1 »</p>
-                        <footer>Prénom, âge</footer>
+                        <div class="reco">Recommande Yogapa · avis Facebook</div>
+                        <p>« Manon est à l'écoute, dès les premiers instants on se sent en sécurité et soutenu. Manon explique clairement chaque posture, toujours tournée vers le bien-être de ses adhérents. De beaux moments de douceur mais aussi des résultats sur le plan physique. Pour ma part, une silhouette qui se dessine à mon rythme. Je vous conseille chaleureusement Manon ! »</p>
+                        <footer>Eli</footer>
                     </blockquote>
                     <blockquote class="quote">
-                        <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
-                        <p>« Texte de l'avis n°2 »</p>
-                        <footer>Prénom, âge</footer>
-                    </blockquote>
-                    <blockquote class="quote">
-                        <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
-                        <p>« Texte de l'avis n°3 »</p>
-                        <footer>Prénom, âge</footer>
+                        <div class="reco">Recommande Yogapa · avis Facebook</div>
+                        <p>« Dynamique et très à l'écoute. »</p>
+                        <footer>Monique</footer>
                     </blockquote>
                 </div>
+                <p class="avis-lien"><a href="https://www.facebook.com/profile.php?id=61596625540800&amp;sk=reviews" target="_blank" rel="noopener">Voir les avis sur Facebook →</a></p>
             </div>
         </section>
 
