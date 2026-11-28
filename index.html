@@ -328,7 +328,7 @@
            ========================================================= */
         .prices { display: grid; gap: 22px; }
         @media (min-width: 650px) { .prices { grid-template-columns: 1fr 1fr; } }
-        @media (min-width: 1000px) { .prices { grid-template-columns: repeat(3, 1fr); } }
+        
 
         .price {
             background: #fff; border-radius: var(--rayon); padding: 26px 24px;
@@ -509,6 +509,18 @@
         .launch-pill:hover { background: var(--fond-2); }
 
         /* Apparition douce au défilement (désactivée si l'utilisateur préfère moins d'animations) */
+        .studio-box { margin-top: 28px; padding: 28px; border-radius: var(--rayon); background: var(--fond-2); border: 1px solid #E3E7EE; }
+        .studio-box h3 { font-family:'Cormorant Garamond',serif; font-size:1.8rem; font-weight:600; margin:4px 0 6px; color: var(--texte); }
+        .studio-box p { color: var(--texte-2); }
+        .sb-cols { display:grid; gap:16px; margin-top:18px; }
+        @media (min-width: 700px) { .sb-cols { grid-template-columns: 1fr 1fr; } }
+        .sb-col { display:flex; flex-direction:column; gap:6px; padding:20px 22px; border-radius:14px; text-decoration:none; }
+        .sb-col b { font-family:'Cormorant Garamond',serif; font-size:1.5rem; font-weight:600; }
+        .sb-col span { font-size:.92rem; line-height:1.55; }
+        .sb-col em { font-style:normal; font-weight:600; font-size:.92rem; margin-top:4px; }
+        .sb-visio { background:#1E2B45; color:#fff; }
+        .sb-salle { background:#fff; color:#2B1F2A; border:1px solid rgba(122,62,101,.25); border-top:5px solid #7A3E65; }
+        .sb-salle b, .sb-salle em { color:#7A3E65; }
         .nouveau-salle { display:block; margin-top: 28px; padding: 26px 28px; border-radius: var(--rayon); background:#fff; border:1px solid rgba(122,62,101,.2); border-left: 6px solid #7A3E65; text-decoration:none; color: var(--texte); box-shadow: var(--ombre); }
         .nouveau-salle .ns-tag { display:block; font-size:.75rem; letter-spacing:.14em; text-transform:uppercase; color:#7A3E65; font-weight:600; margin-bottom:6px; }
         .nouveau-salle strong { display:block; font-family:'Cormorant Garamond',serif; font-size:1.7rem; font-weight:600; color:#7A3E65; margin-bottom:6px; }
@@ -574,7 +586,7 @@
         <a href="#apropos">À propos</a>
         <a href="#faq">Questions fréquentes</a>
         <a href="#contact">Contact</a>
-        <a href="studio-yogapa.html">Studio en ligne (cours visio)</a>
+        <a href="studio-yogapa.html">Studio : cours collectifs</a>
         <a href="#contact" class="btn btn-primary">Prendre rendez-vous</a>
         <p class="menu-contact">Ou appelez-moi : <a href="tel:+33662651292"><strong>06 62 65 12 92</strong></a></p>
     </nav>
@@ -856,31 +868,6 @@
                     </div>
 
                     <div class="price reveal">
-                        <h3>Cours collectifs en visio</h3>
-                        <span class="duration">APA ou yoga adapté, 60 minutes</span>
-                        <div class="amount">13 € <small>/ cours</small></div>
-                        <ul>
-                            <li>Yoga doux · lundi 18h</li>
-                            <li>APA ouvert à tous · mercredi 9h</li>
-                            <li>Cours senior · mercredi 10h30</li>
-                            <li>Abdos / Dos · jeudi 18h</li>
-                        </ul>
-                        <a href="studio-yogapa.html" class="btn btn-outline">Voir le planning</a>
-                    </div>
-
-                    <div class="price reveal">
-                        <h3>Abonnement mensuel</h3>
-                        <span class="duration">Cours collectifs en visio</span>
-                        <div class="amount">30 € <small>/ mois</small></div>
-                        <ul>
-                            <li>1 cours par semaine au choix, soit 7,50 € le cours</li>
-                            <li>Sans engagement, résiliable à tout moment</li>
-                            <li class="only-nosubs"><strong>Disponible à partir du 4 janvier</strong></li>
-                        </ul>
-                        <a href="studio-yogapa.html#tarifs" class="btn btn-outline">Je m'abonne</a>
-                    </div>
-
-                    <div class="price reveal">
                         <h3>Entreprises</h3>
                         <span class="duration">QVT, prévention des TMS · ateliers de 60 min</span>
                         <div class="amount">Sur devis</div>
@@ -911,15 +898,20 @@
                     </div>
                     <div>
                         <h3>Paiement en plusieurs fois</h3>
-                        <p>Disponible sur les abonnements.</p>
+                        <p>Possible pour les abonnements et les forfaits au trimestre du Studio.</p>
                     </div>
                 </div>
-                <a class="nouveau-salle reveal" href="studio-yogapa.html#carcassonne">
-                    <span class="ns-tag">Nouveau en janvier 2027 · à Carcassonne</span>
-                    <strong>Cours santé de la femme</strong>
-                    <span class="ns-txt">Pour les femmes qui vivent avec des troubles gynécologiques (endométriose, SMOP ex-SOPK, adénomyose…). Le mardi de 18h30 à 19h30 au Hangar Blanc · 15 € la séance ou 110 € le trimestre · séance découverte le 5 janvier à 5 €.</span>
-                    <span class="ns-lien">Voir le cours →</span>
-                </a>
+                <div class="studio-box reveal">
+                    <div class="sb-head">
+                        <span class="ns-tag" style="color:var(--sauge)">Cours collectifs</span>
+                        <h3>Envie de bouger en groupe ? Rendez-vous au Studio Yogapa</h3>
+                        <p>Mes cours collectifs ont leur propre espace, avec le planning, les inscriptions et le paiement.</p>
+                    </div>
+                    <div class="sb-cols">
+                        <a class="sb-col sb-visio" href="studio-yogapa.html#tarifs"><b>En visio</b><span>Yoga doux, APA ouvert à tous, cours senior, abdos / dos · dès 13 € la séance · ouverture le 7 décembre</span><em>Voir les cours en visio →</em></a>
+                        <a class="sb-col sb-salle" href="studio-yogapa.html#carcassonne"><b>À Carcassonne</b><span>Nouveau en janvier 2027 : santé de la femme, au Hangar Blanc · 15 € la séance ou 110 € le trimestre</span><em>Voir les cours à Carcassonne →</em></a>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -1023,8 +1015,8 @@
                     <details>
                         <summary>Où se déroulent les séances ?</summary>
                         <div class="answer">À votre domicile dans l'Aude (autour de Carcassonne, Narbonne et Trèbes), ou en
-                            visioconférence partout en France. Les cours collectifs ont lieu en visio, via le
-                            <a href="studio-yogapa.html">studio en ligne</a>.</div>
+                            visioconférence partout en France. Les cours collectifs ont lieu en visio ou en salle à Carcassonne : retrouvez-les sur le
+                            <a href="studio-yogapa.html">Studio Yogapa</a>.</div>
                     </details>
                     <details>
                         <summary>De quel matériel ai-je besoin en visio ?</summary>
@@ -1058,7 +1050,7 @@
                     </a>
                     <a class="social-card reveal" href="studio-yogapa.html">
                         <svg aria-hidden="true"><use href="#i-video"/></svg>
-                        <div><strong>Studio en ligne</strong><span>Planning & réservation des cours visio</span></div>
+                        <div><strong>Studio Yogapa</strong><span>Cours collectifs en visio et à Carcassonne</span></div>
                     </a>
                 </div>
             </div>
@@ -1128,8 +1120,7 @@
                                 <option>Activité Physique Adaptée</option>
                                 <option>Yoga adapté</option>
                                 <option>Séance individuelle</option>
-                                <option>Cours collectifs en visio</option>
-                                <option>Abonnement</option>
+                                <option>Cours collectifs (Studio)</option>
                                 <option>Entreprise</option>
                                 <option>Structure / établissement</option>
                                 <option>Autre question</option>
@@ -1166,7 +1157,7 @@
                         <li><a href="#tarifs">Tarifs</a></li>
                         <li><a href="#apropos">À propos</a></li>
                         <li><a href="#faq">Questions fréquentes</a></li>
-                        <li><a href="studio-yogapa.html">Studio en ligne</a></li>
+                        <li><a href="studio-yogapa.html">Studio Yogapa</a></li>
                     </ul>
                 </div>
                 <div>
