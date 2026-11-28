@@ -1201,6 +1201,9 @@
     .salle-actions { display: flex; flex-wrap: wrap; gap: 12px; }
     .btn-prune { display: inline-block; background: #7A3E65; color: #fff; text-decoration: none; padding: 15px 26px; border-radius: 100px; font-weight: 500; }
     .btn-prune-outline { display: inline-block; border: 1.5px solid #7A3E65; color: #7A3E65; text-decoration: none; padding: 14px 24px; border-radius: 100px; font-weight: 500; }
+    .femme-form { margin-top: 26px; box-shadow: none; border: 1px solid rgba(122,62,101,.2); background: #fdfafc; }
+    .femme-form-title { font-family: 'Cormorant Garamond', serif; font-size: 28px; color: #7A3E65; margin: 0; }
+    .femme-form input:focus, .femme-form select:focus, .femme-form textarea:focus { border-color: #7A3E65; }
     .salle-note { font-size: 13px; color: var(--text-light); margin-top: 18px; line-height: 1.6; }
   </style>
   <script>
@@ -1437,10 +1440,30 @@
         </div>
         <p class="salle-decouverte">✨ <strong>Séance découverte le mardi 5 janvier 2027 à 18h30</strong> : 5 € par personne,
           sur inscription, pour essayer avant de vous engager.</p>
-        <div class="salle-actions">
-          <a class="btn-prune" href="mailto:manon.yogapa@gmail.com?subject=Inscription%20cours%20sant%C3%A9%20de%20la%20femme">Je m'inscris par e-mail</a>
-          <a class="btn-prune-outline" href="tel:+33662651292">06 62 65 12 92</a>
-        </div>
+        <form class="pre-form femme-form" id="femme-form" action="https://formspree.io/f/xrealwrg" method="POST">
+          <input type="hidden" name="_subject" value="Inscription cours santé de la femme">
+          <input type="hidden" name="Cours" value="Santé de la femme (mardi 18h30, Hangar Blanc)">
+          <p class="femme-form-title">Je m'inscris</p>
+          <div class="pre-row">
+            <div><label class="lbl" for="f-nom">Prénom et nom *</label><input type="text" id="f-nom" name="Nom" autocomplete="name" required></div>
+            <div><label class="lbl" for="f-tel">Téléphone *</label><input type="tel" id="f-tel" name="Telephone" autocomplete="tel" required></div>
+          </div>
+          <div><label class="lbl" for="f-email">E-mail *</label><input type="email" id="f-email" name="email" autocomplete="email" required></div>
+          <div><label class="lbl" for="f-formule">Je souhaite</label>
+            <select id="f-formule" name="Formule">
+              <option>La séance découverte du mardi 5 janvier (5 €)</option>
+              <option>Le forfait trimestriel (110 €)</option>
+              <option>Venir à la séance (15 €)</option>
+              <option>Je ne sais pas encore, j'aimerais en parler</option>
+            </select></div>
+          <div><label class="lbl" for="f-msg">Un mot (optionnel)</label>
+            <textarea id="f-msg" name="Message" rows="3" placeholder="Vos questions, vos attentes… (inutile d'indiquer des informations médicales détaillées, nous en parlerons ensemble)"></textarea></div>
+          <p style="font-size: 13px; color: var(--text-light); margin: 0;">Vos informations servent uniquement à confirmer votre inscription. Le paiement se fait sur place.
+            <a href="politique-confidentialite.html" style="color: #7A3E65;">Politique de confidentialité</a> · <a href="cgv.html" style="color: #7A3E65;">CGV</a>.</p>
+          <button type="submit" class="btn-prune" style="border: none; cursor: pointer; font-size: 16px; padding: 16px; width: 100%;">Envoyer mon inscription</button>
+          <p id="femme-status" role="status" aria-live="polite" style="margin:0; text-align:center; font-weight:500;"></p>
+          <p style="font-size: 14px; color: var(--text-mid); margin: 0; text-align: center;">Ou par téléphone : <a href="tel:+33662651292" style="color: #7A3E65; font-weight: 600;">06 62 65 12 92</a></p>
+        </form>
         <p class="salle-note">Le paiement de ce cours se fait sur place, pas en ligne : les liens de paiement du studio en
           visio ne concernent que les cours en visio.</p>
       </article>
@@ -2125,6 +2148,30 @@
             status.textContent = "L'envoi n'a pas fonctionné. Vous pouvez m'écrire à manon.yogapa@gmail.com.";
           })
           .then(function () { submit.disabled = false; submit.textContent = 'Je me pré-inscris'; });
+      });
+    })();
+
+    (function () {
+      var form = document.getElementById('femme-form');
+      if (!form || !window.fetch) return;
+      var status = document.getElementById('femme-status');
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var submit = form.querySelector('button[type="submit"]');
+        submit.disabled = true; submit.textContent = 'Envoi en cours…';
+        status.textContent = '';
+        fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
+          .then(function (res) {
+            if (!res.ok) throw new Error('envoi');
+            form.reset();
+            status.style.color = '#7A3E65';
+            status.textContent = 'Merci, votre inscription est bien envoyée ! Je vous recontacte très vite pour la confirmer.';
+          })
+          .catch(function () {
+            status.style.color = '#A2463A';
+            status.textContent = "L'envoi n'a pas fonctionné. Vous pouvez m'appeler au 06 62 65 12 92 ou m'écrire à manon.yogapa@gmail.com.";
+          })
+          .then(function () { submit.disabled = false; submit.textContent = 'Envoyer mon inscription'; });
       });
     })();
 
