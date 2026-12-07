@@ -1224,9 +1224,9 @@
   </style>
   <script>
     // Date d'ouverture du studio : avant cette date, le site est en mode « pré-inscription »
-    var OUVERTURE_STUDIO = new Date(2026, 11, 7); // 7 décembre 2026 (mois 11 = décembre)
+    var OUVERTURE_STUDIO = new Date(2027, 0, 4); // lundi 4 janvier 2027 (ouverture reportée)
     if (new Date() < OUVERTURE_STUDIO) document.documentElement.classList.add('prelaunch');
-    // Ouverture de l'abonnement mensuel : lundi 4 janvier 2027 (en décembre, cours à l'unité uniquement)
+    // Ouverture de l'abonnement mensuel : lundi 4 janvier 2027
     var OUVERTURE_ABONNEMENT = new Date(2027, 0, 4);
     if (new Date() >= OUVERTURE_ABONNEMENT) document.documentElement.classList.add('subs-open');
   </script>
@@ -1245,7 +1245,7 @@
       <p class="studio-tagline">Studio d'activité physique adaptée &amp; yoga adapté</p>
       <p class="hero-desc">Des cours collectifs doux et adaptés à chacun : en visio, où que vous soyez, et en salle à
         Carcassonne.</p>
-      <div class="launch-badge only-pre">✨ Cours en visio : ouverture le lundi 7 décembre · 1er cours offert aux pré-inscrits</div>
+      <div class="launch-badge only-pre">✨ Cours en visio : ouverture le lundi 4 janvier 2027 · 1er cours offert aux pré-inscrits</div>
       <div class="choix">
         <a class="choix-card choix-visio" href="#tarifs">
           <span class="choix-tag">En visio · partout en France</span>
@@ -1358,7 +1358,7 @@
             style="width: 100%; background: white; color: var(--sage-deep);">Disponible le 4 janvier</span>
           <a href="#preinscription" class="btn-primary only-pre"
             style="width: 100%; background: white; color: var(--sage-deep);">Je me pré-inscris</a>
-          <p class="only-nosubs" style="font-size: 14px; color: var(--sage-pale); margin-top: 14px;">Ouverture de l'abonnement le lundi 4 janvier. En décembre, les cours sont à l'unité.</p>
+          <p class="only-nosubs" style="font-size: 14px; color: var(--sage-pale); margin-top: 14px;">Ouverture de l'abonnement le lundi 4 janvier 2027.</p>
         </div>
 
         <div class="tarif-card"
@@ -1379,8 +1379,8 @@
 
       </div>
 
-      <p class="pause-note" style="margin-top: 40px;">🎄 Pause des fêtes du 21 décembre au 3 janvier inclus · reprise des cours le lundi 4 janvier</p>
-      <p class="pause-note only-pre">Les paiements ouvriront le 7 décembre. En attendant, pré-inscrivez-vous pour être prévenu·e en premier.</p>
+      <p class="pause-note only-pre" style="margin-top: 40px;">🎄 Ouverture des cours en visio le lundi 4 janvier 2027</p>
+      <p class="pause-note only-pre">Les paiements ouvriront le 4 janvier. En attendant, pré-inscrivez-vous pour être prévenu·e en premier.</p>
 
       <!-- Sécurité paiement -->
       <div
@@ -1512,7 +1512,7 @@
         <button class="today-btn" onclick="goToday()">Aujourd'hui</button>
       </div>
     </div>
-    <p class="pause-note">🎄 Pause des fêtes du 21 décembre au 3 janvier inclus · reprise le lundi 4 janvier</p>
+    <p class="pause-note only-pre">🎄 Ouverture des cours en visio le lundi 4 janvier 2027</p>
     <div class="cal-wrapper">
       <div class="cal-grid" id="cal-grid"></div>
     </div>
@@ -1522,7 +1522,7 @@
   <section class="pre-section only-pre" id="preinscription">
     <div class="pre-inner">
       <div style="text-align:center; margin-bottom: 40px;">
-        <p class="section-label">Ouverture le lundi 7 décembre</p>
+        <p class="section-label">Ouverture le lundi 4 janvier 2027</p>
         <h2 class="section-title">Je me <em>pré-inscris</em></h2>
         <p style="font-size: 17px; color: var(--text-mid); line-height: 1.6; margin-top: 16px;">Gratuit et sans engagement.
           Vous serez prévenu·e en premier à l'ouverture, avec le lien pour réserver votre place.</p>
@@ -1924,7 +1924,7 @@
     const SLOT_H = 60; // px par heure
     const JOURS_COURTS = ['Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam', 'Dim'];
 
-    const launchLundi = new Date(2026, 11, 7); // Ouverture : lundi 7 décembre 2026
+    const launchLundi = new Date(2027, 0, 4); // Ouverture : lundi 4 janvier 2027
     // Pause des fêtes (aucun cours entre ces deux dates incluses)
     const PAUSE_DEBUT = new Date(2026, 11, 21);
     const PAUSE_FIN = new Date(2027, 0, 3, 23, 59);
@@ -2211,7 +2211,7 @@
             if (!res.ok) throw new Error('envoi');
             form.reset();
             status.style.color = 'var(--sage-deep)';
-            status.textContent = 'Merci, votre pré-inscription est bien enregistrée ! Je vous recontacte avant l\'ouverture du 7 décembre.';
+            status.textContent = 'Merci, votre pré-inscription est bien enregistrée ! Je vous recontacte avant l\'ouverture du 4 janvier.';
           })
           .catch(function () {
             status.style.color = '#A2463A';
