@@ -1215,6 +1215,12 @@
     .salle-infos b { display: block; font-size: 12px; letter-spacing: .15em; text-transform: uppercase; color: #7A3E65; margin-bottom: 4px; font-weight: 500; }
     .salle-decouverte { background: #7A3E65; color: #fff; border-radius: 14px; padding: 18px 20px; font-size: 16px; line-height: 1.55; margin-bottom: 26px; }
     .salle-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .salle-card.yoga { border-color: rgba(79,107,92,.22); border-left-color: #4F6B5C; margin-bottom: 30px; }
+    .salle-card.yoga h3, .salle-card.yoga .salle-infos b { color: #4F6B5C; }
+    .salle-card.yoga .salle-infos div { background: #eef3ef; }
+    .salle-card.yoga .salle-decouverte { background: #4F6B5C; }
+    .btn-sauge { display: inline-block; background: #4F6B5C; color: #fff; text-decoration: none; padding: 15px 26px; border-radius: 100px; font-weight: 500; }
+    .btn-sauge-outline { display: inline-block; border: 1.5px solid #4F6B5C; color: #4F6B5C; text-decoration: none; padding: 14px 24px; border-radius: 100px; font-weight: 500; }
     .btn-prune { display: inline-block; background: #7A3E65; color: #fff; text-decoration: none; padding: 15px 26px; border-radius: 100px; font-weight: 500; }
     .btn-prune-outline { display: inline-block; border: 1.5px solid #7A3E65; color: #7A3E65; text-decoration: none; padding: 14px 24px; border-radius: 100px; font-weight: 500; }
     .femme-form { margin-top: 26px; box-shadow: none; border: 1px solid rgba(122,62,101,.2); background: #fdfafc; }
@@ -1257,7 +1263,7 @@
         <a class="choix-card choix-salle" href="#carcassonne">
           <span class="choix-tag">En salle · Carcassonne</span>
           <span class="choix-titre">Les cours à Carcassonne</span>
-          <span class="choix-txt">Santé de la femme, au Hangar Blanc, le mardi soir. En petit groupe de 10 personnes maximum.</span>
+          <span class="choix-txt">Au Hangar Blanc : yoga doux le mercredi soir, santé de la femme le mardi soir. En petit groupe de 10 personnes maximum.</span>
           <span class="choix-prix">15 € la séance · 110 € le trimestre</span>
           <span class="choix-lien">Découvrir →</span>
         </a>
@@ -1453,6 +1459,24 @@
         <p class="section-label">En salle, à Carcassonne</p>
         <h2 class="section-title" style="margin-bottom: 0;">Les cours <em>à Carcassonne</em></h2>
       </div>
+      <article class="salle-card yoga" id="yoga-doux">
+        <h3>Yoga doux</h3>
+        <p class="salle-intro">Une heure pour relâcher les tensions de la semaine. On tient chaque posture plusieurs respirations,
+          pour aller un peu plus loin, en douceur, et gagner en souplesse. Ouvert à tous, débutants bienvenus.</p>
+        <div class="salle-infos">
+          <div><b>Quand</b>Le mercredi de 18h30 à 19h30<br>à partir du 6 janvier 2027</div>
+          <div><b>Où</b>Le Hangar Blanc<br>10 rue Pierre Germain, Carcassonne</div>
+          <div><b>Tarifs</b>15 € la séance<br>ou 110 € le trimestre (environ 12 cours)</div>
+          <div><b>Pratique</b>10 personnes maximum<br>Tapis prêtés sur place, ou apportez le vôtre</div>
+        </div>
+        <p class="salle-decouverte">✨ <strong>Séance découverte le mercredi 6 janvier 2027 à 18h30</strong> : 5 € par personne,
+          sur inscription, pour essayer avant de vous engager.</p>
+        <div class="salle-actions">
+          <a class="btn-sauge" href="sms:+33662651292?body=YOGA%20">M'inscrire par SMS</a>
+          <a class="btn-sauge-outline" href="tel:+33662651292">Appeler le 06 62 65 12 92</a>
+        </div>
+        <p style="margin-top: 14px; font-size: 14px; color: var(--text-mid);">Par SMS : envoyez « YOGA » et votre prénom au 06 62 65 12 92. Je vous réponds personnellement. Paiement sur place.</p>
+      </article>
       <article class="salle-card">
         <h3>Santé de la femme</h3>
         <p class="salle-intro">Un cours en petit groupe pour les femmes qui vivent avec des troubles gynécologiques :
