@@ -200,6 +200,9 @@
         body.menu-open { overflow: hidden; }
 
         .header-right { display: flex; align-items: center; gap: 12px; }
+        .header-planning { display: inline-flex; align-items: center; min-height: 40px; padding: 6px 14px; border-radius: 999px; border: 2px solid var(--terracotta); color: var(--terracotta-fonce); font-weight: 600; font-size: .85rem; text-decoration: none; white-space: nowrap; }
+        .header-planning:hover { background: var(--fond-2); }
+        .mobile-menu > a.menu-planning { color: var(--sauge); }
         @media (min-width: 700px) {
             .brand span { display: block; }
             .header-cta { display: inline-flex; min-height: 44px; padding: 8px 20px; font-size: .9rem; }
@@ -582,6 +585,7 @@
             </a>
 
             <div class="header-right">
+            <a href="planning.html" class="header-planning">Planning</a>
             <a href="#contact" class="btn btn-primary header-cta">Prendre rendez-vous</a>
 
             <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
@@ -592,6 +596,7 @@
     </header>
 
     <nav class="mobile-menu" id="mobile-menu" aria-label="Menu">
+        <a href="planning.html" class="menu-planning">📅 Planning des cours</a>
         <a href="#pour-qui">Pour qui ?</a>
         <a href="#prestations">Prestations</a>
         <a href="#tarifs">Tarifs</a>
@@ -939,7 +944,7 @@
                     </div>
                     <div class="sb-cols">
                         <a class="sb-col sb-visio" href="studio-yogapa.html#tarifs"><b>En visio</b><span>Yoga doux, APA ouvert à tous, cours senior, abdos / dos · dès 13 € la séance · ouverture le 4 janvier</span><em>Voir les cours en visio →</em></a>
-                        <a class="sb-col sb-salle" href="studio-yogapa.html#carcassonne"><b>À Carcassonne</b><span>Nouveau en janvier 2027 au Hangar Blanc : yoga doux le mercredi, santé de la femme le mardi · 15 € la séance ou 110 € le trimestre</span><em>Voir les cours à Carcassonne →</em></a>
+                        <a class="sb-col sb-salle" href="planning.html"><b>À Carcassonne</b><span>Nouveau en janvier 2027 : marche afghane le lundi, santé de la femme le mardi et yoga doux le mercredi au Hangar Blanc</span><em>Voir le planning →</em></a>
                     </div>
                 </div>
             </div>

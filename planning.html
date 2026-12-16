@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Planning des cours à Carcassonne – Yogapa, Manon Monin</title>
+  <meta name="description" content="Le planning de mes cours en petit groupe à Carcassonne : marche afghane le lundi, santé de la femme le mardi, yoga doux le mercredi au Hangar Blanc. Horaires, lieux, tarifs et inscription par SMS.">
+  <link rel="canonical" href="https://yogapa.fr/planning.html">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Yogapa – Manon Monin">
+  <meta property="og:title" content="Planning des cours à Carcassonne">
+  <meta property="og:description" content="Marche afghane le lundi, santé de la femme le mardi, yoga doux le mercredi. En petit groupe, débutants bienvenus.">
+  <meta property="og:url" content="https://yogapa.fr/planning.html">
+  <meta property="og:image" content="https://yogapa.fr/img/partage-yogapa.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23B08A6E'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' text-anchor='middle' fill='%23FAF7F2'%3EY%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --fond: #FFFFFF;
+      --fond-2: #F4F6F9;
+      --sable: #DDE3EC;
+      --marine: #1E2B45;
+      --marine-fonce: #141D31;
+      --texte: #1B2233;
+      --texte-2: #4A5468;
+      --sauge: #4F6B5C;  --sauge-pale: #EBF1ED;
+      --prune: #7A3E65;  --prune-pale: #F5ECF2;
+      --terre: #B5653A;  --terre-pale: #F8EEE7;
+      --bleu: #3D6A8C;   --bleu-pale: #E8EFF5;
+      --or: #E8B23A;
+      --rayon: 18px;
+      --ombre: 0 10px 30px rgba(27, 34, 51, .07);
+      --header-h: 68px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 14px); -webkit-text-size-adjust: 100%; }
+    body { font-family: 'Montserrat', system-ui, sans-serif; line-height: 1.6; color: var(--texte); background: var(--fond); overflow-x: hidden; }
+    img { max-width: 100%; display: block; height: auto; }
+    a { color: inherit; }
+    h1, h2, h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; line-height: 1.12; }
+    :focus-visible { outline: 3px solid var(--marine); outline-offset: 3px; border-radius: 6px; }
+    .wrap { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+
+    /* En-tête */
+    .header { position: fixed; inset: 0 0 auto 0; height: var(--header-h); z-index: 1000; background: rgba(255,255,255,.94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--sable); }
+    .header .wrap { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .brand img { height: 36px; width: auto; }
+    .header-right { display: flex; align-items: center; gap: 6px; }
+    .header-tel { display: none; }
+    .burger { width: 46px; height: 46px; display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; background: none; border: 0; cursor: pointer; border-radius: 12px; }
+    .burger span { width: 24px; height: 2px; background: var(--texte); border-radius: 2px; transition: transform .3s, opacity .3s; }
+    .burger[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .burger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+    .burger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+    .menu { position: fixed; inset: var(--header-h) 0 0 0; background: var(--fond); padding: 20px 20px 40px; display: flex; flex-direction: column; transform: translateX(100%); visibility: hidden; transition: transform .3s ease, visibility .3s; overflow-y: auto; z-index: 999; }
+    .menu.open { transform: none; visibility: visible; }
+    .menu > a { font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; font-weight: 600; text-decoration: none; padding: 10px 0; border-bottom: 1px solid var(--sable); }
+    .menu > a[aria-current="page"] { color: var(--bleu); }
+    .menu .menu-contact { margin-top: 22px; color: var(--texte-2); font-size: .95rem; }
+    body.menu-open { overflow: hidden; }
+    @media (min-width: 700px) {
+      .header-tel { display: inline-flex; align-items: center; min-height: 42px; padding: 8px 18px; border-radius: 999px; background: var(--marine); color: #fff; font-weight: 600; font-size: .88rem; text-decoration: none; }
+      .menu { left: auto; width: 400px; box-shadow: -10px 0 30px rgba(27,34,51,.1); }
+    }
+
+    /* Titre */
+    .intro { padding: calc(var(--header-h) + 34px) 0 26px; background: linear-gradient(170deg, #fff 0%, var(--fond-2) 100%); }
+    .eyebrow { display: inline-block; font-size: .76rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--marine); margin-bottom: 10px; }
+    .intro h1 { font-size: clamp(2.3rem, 7vw, 3.4rem); }
+    .intro h1 em { font-style: italic; color: var(--bleu); }
+    .intro p.lead { color: var(--texte-2); margin-top: 12px; max-width: 620px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+    .badges span { font-size: .8rem; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: #fff; border: 1px solid var(--sable); }
+
+    /* La semaine en un coup d'œil */
+    .semaine { padding: 26px 0 10px; }
+    .semaine h2, .cours h2, .bloc h2 { font-size: clamp(1.8rem, 5vw, 2.3rem); margin-bottom: 16px; }
+    .jours { display: grid; gap: 12px; }
+    .jour { display: grid; grid-template-columns: 86px 1fr; align-items: stretch; background: #fff; border: 1px solid var(--sable); border-radius: var(--rayon); overflow: hidden; text-decoration: none; box-shadow: var(--ombre); transition: transform .2s, box-shadow .2s; }
+    .jour:hover { transform: translateY(-2px); box-shadow: 0 14px 34px rgba(27,34,51,.1); }
+    .jour .j { background: var(--c); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 14px 6px; text-align: center; }
+    .jour .j b { font-size: 1.05rem; letter-spacing: .02em; }
+    .jour .j small { font-size: .72rem; opacity: .9; margin-top: 2px; }
+    .jour .d { padding: 14px 16px; display: flex; flex-direction: column; gap: 2px; }
+    .jour .h { font-weight: 600; font-size: 1.05rem; color: var(--c); }
+    .jour .t { font-family: 'Cormorant Garamond', serif; font-size: 1.55rem; font-weight: 600; line-height: 1.1; }
+    .jour .l { font-size: .86rem; color: var(--texte-2); }
+    .jour .go { font-size: .82rem; font-weight: 600; color: var(--c); margin-top: 4px; }
+    @media (min-width: 860px) {
+      .jours { grid-template-columns: repeat(3, 1fr); }
+      .jour { grid-template-columns: 1fr; }
+      .jour .j { flex-direction: row; gap: 8px; padding: 12px; }
+      .jour .j small { margin: 0; }
+      .jour .d { padding: 18px 20px 20px; }
+    }
+    .vide { margin-top: 12px; font-size: .86rem; color: var(--texte-2); }
+    .vide a { font-weight: 600; color: var(--bleu); }
+
+    /* Dates à retenir */
+    .dates { margin: 26px 0 0; background: var(--marine); color: #fff; border-radius: var(--rayon); padding: 20px 20px; display: grid; gap: 12px; }
+    .dates p.titre { font-weight: 600; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--or); }
+    .dates ul { list-style: none; display: grid; gap: 10px; }
+    .dates li { display: flex; gap: 12px; align-items: baseline; }
+    .dates li b { flex: none; min-width: 92px; color: #fff; }
+    .dates li span { color: rgba(255,255,255,.85); font-size: .93rem; }
+    @media (min-width: 860px) { .dates { grid-template-columns: 200px 1fr; align-items: center; padding: 22px 28px; } .dates ul { grid-template-columns: repeat(3, 1fr); } .dates li { flex-direction: column; gap: 2px; } }
+
+    /* Fiches des cours */
+    .cours { padding: 46px 0 10px; }
+    .fiches { display: grid; gap: 18px; }
+    @media (min-width: 860px) { .fiches { grid-template-columns: repeat(3, 1fr); } }
+    .fiche { background: #fff; border: 1px solid var(--sable); border-top: 5px solid var(--c); border-radius: var(--rayon); padding: 22px 20px; display: flex; flex-direction: column; box-shadow: var(--ombre); }
+    .fiche .tag { align-self: flex-start; font-size: .74rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--c); background: var(--p); padding: 5px 10px; border-radius: 999px; }
+    .fiche h3 { font-size: 1.85rem; margin: 10px 0 6px; }
+    .fiche > p { font-size: .93rem; color: var(--texte-2); }
+    .fiche dl { margin: 16px 0; display: grid; gap: 10px; }
+    .fiche dl div { display: grid; grid-template-columns: 22px 1fr; gap: 10px; font-size: .92rem; }
+    .fiche dt svg { width: 20px; height: 20px; color: var(--c); margin-top: 2px; }
+    .fiche dd b { display: block; }
+    .fiche dd a { color: var(--c); font-weight: 600; font-size: .85rem; }
+    .fiche .decouverte { background: var(--p); border-radius: 12px; padding: 10px 12px; font-size: .88rem; margin-bottom: 16px; }
+    .fiche .actions { margin-top: auto; display: grid; gap: 8px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 10px 20px; border-radius: 999px; font: 600 .95rem 'Montserrat', sans-serif; text-decoration: none; border: 2px solid transparent; text-align: center; transition: transform .2s, background .2s; }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-c { background: var(--c); color: #fff; }
+    .btn-o { border-color: var(--c); color: var(--c); background: transparent; }
+
+    /* Blocs du bas */
+    .bloc { padding: 40px 0 10px; }
+    .autres { display: grid; gap: 14px; }
+    @media (min-width: 760px) { .autres { grid-template-columns: repeat(3, 1fr); } }
+    .autre { background: var(--fond-2); border-radius: var(--rayon); padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 6px; border: 1px solid transparent; transition: border-color .2s; }
+    .autre:hover { border-color: var(--sable); }
+    .autre b { font-family: 'Cormorant Garamond', serif; font-size: 1.45rem; }
+    .autre span { font-size: .9rem; color: var(--texte-2); }
+    .autre em { font-style: normal; font-weight: 600; font-size: .86rem; color: var(--bleu); margin-top: auto; }
+    .autre .soon { display: inline-block; font-size: .7rem; font-weight: 600; background: var(--or); color: var(--marine); border-radius: 999px; padding: 2px 8px; margin-left: 6px; vertical-align: middle; font-family: 'Montserrat', sans-serif; }
+
+    .contact { margin: 46px 0 0; background: var(--marine); color: #fff; padding: 40px 0 46px; text-align: center; }
+    .contact h2 { font-size: clamp(1.8rem, 5vw, 2.4rem); }
+    .contact p { color: rgba(255,255,255,.85); margin: 10px auto 22px; max-width: 520px; }
+    .contact .row { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+    .btn-w { background: #fff; color: var(--marine); }
+    .btn-wo { border-color: rgba(255,255,255,.7); color: #fff; }
+    .contact small { display: block; margin-top: 18px; color: rgba(255,255,255,.7); font-size: .82rem; }
+    footer { background: var(--marine-fonce); color: rgba(255,255,255,.75); font-size: .82rem; padding: 18px 0 calc(18px + env(safe-area-inset-bottom)); }
+    footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: space-between; }
+    footer a { color: #fff; }
+  </style>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+      <symbol id="i-euro" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 6.5A7 7 0 1 0 17 17.5"/><path d="M4 10h9M4 14h9"/></symbol>
+      <symbol id="i-group" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 5.2a3.2 3.2 0 0 1 0 6M18 14.4c1.8.8 3 2.7 3 5.6"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="header">
+    <div class="wrap">
+      <a href="index.html" class="brand" aria-label="Yogapa, retour à l'accueil"><img src="img/logo.png" alt="Yogapa" width="107" height="36"></a>
+      <div class="header-right">
+        <a class="header-tel" href="tel:+33662651292">06 62 65 12 92</a>
+        <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="menu" id="menu" aria-label="Menu">
+    <a href="index.html">Accueil</a>
+    <a href="planning.html" aria-current="page">Planning des cours</a>
+    <a href="studio-yogapa.html#carcassonne">Cours à Carcassonne</a>
+    <a href="sante-de-la-femme.html">Santé de la femme</a>
+    <a href="studio-yogapa.html">Studio en ligne (visio)</a>
+    <a href="index.html#prestations">Séances individuelles</a>
+    <a href="index.html#contact">Contact</a>
+    <p class="menu-contact">Une question ? <a href="tel:+33662651292"><strong>06 62 65 12 92</strong></a></p>
+  </nav>
+
+  <main>
+    <section class="intro">
+      <div class="wrap">
+        <span class="eyebrow">Cours en présentiel · Carcassonne</span>
+        <h1>Le planning <em>des cours</em></h1>
+        <p class="lead">Trois cours par semaine, en petit groupe, à partir de janvier 2027. Débutants bienvenus : chaque exercice s'adapte à vous.</p>
+        <div class="badges"><span>10 personnes max.</span><span>Séance découverte à 5 €</span><span>Prescription d'APA acceptée</span></div>
+      </div>
+    </section>
+
+    <section class="semaine" aria-labelledby="t-semaine">
+      <div class="wrap">
+        <h2 id="t-semaine">La semaine en un coup d'œil</h2>
+        <div class="jours">
+          <a class="jour" href="#marche-afghane" style="--c:var(--terre)">
+            <div class="j"><b>Lundi</b><small>dès mi-janvier</small></div>
+            <div class="d"><span class="h">10h – 11h30</span><span class="t">Marche afghane</span><span class="l">En plein air · lieu fixé avec le groupe</span><span class="go">Voir le cours →</span></div>
+          </a>
+          <a class="jour" href="#sante-femme" style="--c:var(--prune)">
+            <div class="j"><b>Mardi</b><small>dès le 12 janvier</small></div>
+            <div class="d"><span class="h">18h30 – 19h30</span><span class="t">Santé de la femme</span><span class="l">Le Hangar Blanc, Carcassonne</span><span class="go">Voir le cours →</span></div>
+          </a>
+          <a class="jour" href="#yoga-doux" style="--c:var(--sauge)">
+            <div class="j"><b>Mercredi</b><small>dès le 6 janvier</small></div>
+            <div class="d"><span class="h">18h30 – 19h30</span><span class="t">Yoga doux</span><span class="l">Le Hangar Blanc, Carcassonne</span><span class="go">Voir le cours →</span></div>
+          </a>
+        </div>
+        <p class="vide">Vous ne pouvez pas venir sur place ? <a href="studio-yogapa.html">Découvrez les cours en visio →</a></p>
+
+        <div class="dates">
+          <p class="titre">Dates à retenir</p>
+          <ul>
+            <li><b>Mar. 5 janv.</b><span>Découverte santé de la femme, 18h30 · 5 €</span></li>
+            <li><b>Mer. 6 janv.</b><span>Découverte yoga doux, 18h30 · 5 €</span></li>
+            <li><b>Mi-janvier</b><span>Première marche afghane, le lundi à 10h</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="cours" aria-labelledby="t-cours">
+      <div class="wrap">
+        <h2 id="t-cours">Les cours en détail</h2>
+        <div class="fiches">
+
+          <article class="fiche" id="marche-afghane" style="--c:var(--terre);--p:var(--terre-pale)">
+            <span class="tag">Lundi · plein air</span>
+            <h3>Marche afghane</h3>
+            <p>Une marche rythmée par la respiration. Accessible à tous : on avance à son pas, sans s'essouffler, et on repart l'esprit plus léger.</p>
+            <dl>
+              <div><dt><svg aria-hidden="true"><use href="#i-clock"/></svg></dt><dd><b>Lundi, 10h – 11h30</b>À partir de mi-janvier 2027</dd></div>
+              <div><dt><svg aria-hidden="true"><use href="#i-pin"/></svg></dt><dd><b>En plein air, autour de Carcassonne</b>Rendez-vous fixé avec le groupe</dd></div>
+              <div><dt><svg aria-hidden="true"><use href="#i-euro"/></svg></dt><dd><b>8 € la séance</b>ou 60 € le trimestre</dd></div>
+              <div><dt><svg aria-hidden="true"><use href="#i-group"/></svg></dt><dd>Prévoir de bonnes chaussures et une bouteille d'eau</dd></div>
+            </dl>
+            <p class="decouverte">✨ <b>Première marche mi-janvier</b> : inscrivez-vous, je vous envoie la date et le lieu de rendez-vous par SMS.</p>
+            <div class="actions">
+              <a class="btn btn-c" href="sms:+33662651292?body=MARCHE%20">M'inscrire par SMS</a>
+            </div>
+          </article>
+
+          <article class="fiche" id="sante-femme" style="--c:var(--prune);--p:var(--prune-pale)">
+            <span class="tag">Mardi · en salle</span>
+            <h3>Santé de la femme</h3>
+            <p>Endométriose, SMOP (ex-SOPK), règles douloureuses… Un cours d'activité physique adaptée qui s'ajuste à vos symptômes du jour, même les jours difficiles.</p>
+            <dl>
+              <div><dt><svg aria-hidden="true"><use href="#i-clock"/></svg></dt><dd><b>Mardi, 18h30 – 19h30</b>À partir du 12 janvier 2027</dd></div>
+              <div><dt><svg aria-hidden="true"><use href="#i-pin"/></svg></dt><dd><b>Le Hangar Blanc</b>10 rue Pierre Germain, Carcassonne<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Hangar+Blanc+10+rue+Pierre+Germain+Carcassonne" target="_blank" rel="noopener">Voir sur la carte</a></dd></div>
+              <div><dt><svg aria-hidden="true"><use href="#i-euro"/></svg></dt><dd><b>15 € la séance</b>ou 110 € le trimestre</dd></div>
+              <div><dt><svg aria-hidden="true"><use href="#i-group"/></svg></dt><dd>10 femmes maximum · matériel fourni</dd></div>
+            </dl>
+            <p class="decouverte">✨ <b>Découverte le mardi 5 janvier à 18h30</b> : 5 €, sur inscription.</p>
+            <div class="actions">
+              <a class="btn btn-c" href="sante-de-la-femme.html#inscription">M'inscrire</a>
+              <a class="btn btn-o" href="sante-de-la-femme.html">Tout savoir sur ce cours</a>
+            </div>
+          </article>
+
+          <article class="fiche" id="yoga-doux" style="--c:var(--sauge);--p:var(--sauge-pale)">
+            <span class="tag">Mercredi · en salle</span>
+            <h3>Yoga doux</h3>
+            <p>Des postures tenues plusieurs respirations, pour relâcher les tensions de la semaine et gagner en souplesse, en douceur. Ouvert à tous.</p>
+            <dl>
+              <div><dt><svg aria-hidden="true"><use href="#i-clock"/></svg></dt><dd><b>Mercredi, 18h30 – 19h30</b>À partir du 6 janvier 2027</dd></div>
+              <div><dt><svg aria-hidden="true"><use href="#i-pin"/></svg></dt><dd><b>Le Hangar Blanc</b>10 rue Pierre Germain, Carcassonne<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Hangar+Blanc+10+rue+Pierre+Germain+Carcassonne" target="_blank" rel="noopener">Voir sur la carte</a></dd></div>
+              <div><dt><svg aria-hidden="true"><use href="#i-euro"/></svg></dt><dd><b>15 € la séance</b>ou 110 € le trimestre</dd></div>
+              <div><dt><svg aria-hidden="true"><use href="#i-group"/></svg></dt><dd>10 personnes maximum · tapis prêtés, ou apportez le vôtre</dd></div>
+            </dl>
+            <p class="decouverte">✨ <b>Découverte le mercredi 6 janvier à 18h30</b> : 5 €, sur inscription.</p>
+            <div class="actions">
+              <a class="btn btn-c" href="sms:+33662651292?body=YOGA%20">M'inscrire par SMS</a>
+              <a class="btn btn-o" href="studio-yogapa.html#yoga-doux">Plus d'infos</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="bloc" aria-labelledby="t-autres">
+      <div class="wrap">
+        <h2 id="t-autres">Et aussi</h2>
+        <div class="autres">
+          <a class="autre" href="docs/planning-cours-yogapa.pdf" target="_blank" rel="noopener">
+            <b>Le planning en PDF</b>
+            <span>Tous les cours sur une page, à imprimer ou à transférer à un proche.</span>
+            <em>Télécharger →</em>
+          </a>
+          <a class="autre" href="index.html#prestations">
+            <b>Séances individuelles</b>
+            <span>Un programme sur mesure, à domicile (Trèbes, Carcassonne) ou en visio.</span>
+            <em>En savoir plus →</em>
+          </a>
+          <a class="autre" href="studio-yogapa.html">
+            <b>Studio en ligne</b>
+            <span>Des cours en direct et en petit groupe, depuis chez vous, dès le 4 janvier.</span>
+            <em>Voir les cours en visio →</em>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" aria-labelledby="t-contact">
+      <div class="wrap">
+        <h2 id="t-contact">Une question avant de venir ?</h2>
+        <p>Écrivez-moi par SMS ou appelez-moi, je vous réponds personnellement. Paiement sur place.</p>
+        <div class="row">
+          <a class="btn btn-w" href="sms:+33662651292">M'écrire par SMS</a>
+          <a class="btn btn-wo" href="tel:+33662651292">Appeler le 06 62 65 12 92</a>
+        </div>
+        <small>Pour vous inscrire par SMS : envoyez le nom du cours et votre prénom.</small>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© Yogapa · Manon Monin, enseignante en Activité Physique Adaptée</span>
+      <span><a href="mentions-legales.html">Mentions légales</a> · <a href="https://instagram.com/manon_yogapa" target="_blank" rel="noopener">Instagram</a></span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var burger = document.getElementById('burger');
+      var menu = document.getElementById('menu');
+      function setMenu(open) {
+        menu.classList.toggle('open', open);
+        document.body.classList.toggle('menu-open', open);
+        burger.setAttribute('aria-expanded', open);
+        burger.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+      }
+      burger.addEventListener('click', function () { setMenu(!menu.classList.contains('open')); });
+      menu.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+    })();
+  </script>
+</body>
+</html>
